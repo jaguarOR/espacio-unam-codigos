@@ -1050,15 +1050,13 @@ Tomaste la pastilla correcta: saliste de la Matrix y entraste a Espacio. Idea de
 
 Se descompuso el metro, el tráfico no avanzaba o el camión nunca pasó… y aun así llegaste a clase. Idea de Ángel Ian, Raúl, José Eduardo y Christian Yahel. Solo se gana con su código secreto.
 
+**X3N0V3N**
+
 **CU1D4D0R3S**
 
 Gracias a quienes vigilan, hacen rondines, limpian y dan mantenimiento para que la UNAM sea un lugar seguro y bonito todos los días. Serie «Gracias a quienes nos cuidan». Idea de Sofía, Jorge Emilio y Miguel Ángel. Medalla secreta.
 
 YS1S1
-
-La fe universitaria: en el examen, en la beca, en el partido. ¿Y si sí?
-
-X3N0V3N
 
 ¿Alguien tiene el código de la “startup"?
 
@@ -1776,7 +1774,7 @@ Lingüística Aplicada: **7JA7UX, , KSQA7Y, LH2NV7**
 
 Teatro y actuación: **DNX7NY**
 
-(*Centro de Nanos y Nano (Ensenada):*
+*CNYN(Centro de Nanociencias y Nanotecnología) (Ensenada):*
 
 Nanotecnología: **BXCKLK**
 
