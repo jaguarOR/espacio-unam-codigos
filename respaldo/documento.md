@@ -1588,7 +1588,7 @@ Medicina Veterinaria y Zootecnia: **4QSM4X**, **9UA5EN, ZW8MBV, 3J2QT2, SS2V9T, 
 
 Enfermería: **JXMAQR**, **G5M54T**, **SFS8D8**, **ZAFCPW**, **AMPZ69, DW7V8V, 6A43KN, 2HGZPR**
 
-Enfermería y Obstetricia: **GSKBMJ**, **RPGJKF, YUCQJJ, FFH3UL**
+Enfermería y Obstetricia: **GSKBMJ**, **RPGJKF,YUCQJJ, FFH3UL**
 
 ### ***Facultad de Música***  {#facultad-de-música}
 
