@@ -456,7 +456,7 @@
 | `VVXVRV` | Jahuey | doc |
 | `J6VTDU` | Janetzy | doc |
 | `HDUHXC` | Jarillo | doc |
-| `H8MKFQ` | Jeronim | doc |
+| `H8MKFQ` | Jeronimo | doc |
 | `7NSF65` | Juárez | doc |
 | `XTGNQB` | Justo | doc |
 | `Z2PFT2` | Jimenez | doc |
@@ -961,6 +961,7 @@
 | `GSKBMJ` | Vázquez | doc |
 | `U7GRLW` | Vázquez | doc |
 | `QC4WVW` | Vázquez | doc |
+| `ME6AAR` | Vázquez | doc |
 | `KBL9AS` | Valadez | doc |
 | `CLQ8NT` | Valdés | doc |
 | `XCHMUY` | Valdés | doc |
@@ -978,7 +979,6 @@
 | `P7PAUD` | Vallejo | doc |
 | `RMNQ7T` | Vargas | doc |
 | `E92887` | Vargas | doc |
-| `ME6AAR` | Vázquez | doc |
 | `EBAGVV` | Vega | doc |
 | `NBDGLB` | Vega | doc |
 | `CSSVLE` | Velasco | doc |

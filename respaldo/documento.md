@@ -1052,11 +1052,11 @@ Se descompuso el metro, el tráfico no avanzaba o el camión nunca pasó… y au
 
 **X3N0V3N**
 
+Xenovenator espinosai, «el cazador extraño»: un dinosaurio con plumas hallado en Coahuila, el primer troodóntido nombrado en México, que lleva su nombre en honor de Luis Espinosa Arrubarrena, paleontólogo del Museo de Geología de la UNAM. Idea de Israel Adrián. Medalla secreta
+
 **CU1D4D0R3S**
 
 Gracias a quienes vigilan, hacen rondines, limpian y dan mantenimiento para que la UNAM sea un lugar seguro y bonito todos los días. Serie «Gracias a quienes nos cuidan». Idea de Sofía, Jorge Emilio y Miguel Ángel. Medalla secreta.
-
-YS1S1
 
 ¿Alguien tiene el código de la “startup"?
 
@@ -1178,7 +1178,7 @@ Las medallas de carreras con menos de 500 personas en Espacio ahora brillan con 
 
 **Comunicación:**
 
-**Desarrollo territorial:** SYGFBMSYGFBM
+**Desarrollo territorial:** SYGFBM
 
 **Economía Industrial:**  H8W2VQ
 
@@ -1616,7 +1616,7 @@ Química: **C2E6DR**, **B9ELGM, 3LX4CZ, QQPBAM, HE4X2K, DUZ6ZW**
 
 Química de Alimentos: **KLVKPA, G7J6WU**,  **U6P443**, **7ZSVSC,** **WQPRJZ**, **WUJYVC, XP7XAD, 4R4MNQ**
 
-Química e Ingeniería en Materiales: **AWFUWK, QE4UEL,**
+  Química e Ingeniería en Materiales: **AWFUWK, QE4UEL,**
 
 Química Farmacéutico Biológica: **LX6WZD**,  **6QTNCX**, **PA7FWF**, **X82MPH, BD452P, MXM4V3, T3CJMF JQAF7Q, 4QY6A9, GNTMN6, ASGK4F, XLX3BE,**
 
@@ -1841,7 +1841,7 @@ L9A6EJ \- **Humberto** 6A755S **\- Hansel** |
 | **K** |
 | C4CR5W \- **Kai** S6FD5B, VV4X6H, 79LV2Z \- **Karen** KZUHQL, V8NSTH \- **Karina** BE5FU9, PYDJVG, VQW8C2, QXN8JQ, 4GVFW , FFWLPX, 8EJFYT,GTMTH9, CEB2F7, YTGL83, 2KC976 \- **Karla** 84HDNQ, WUJNCD \- **Karime** DL95TY \- **Karlo** ZLK3YB \- **Karol**  J4MQAK- **Katerine**  CF4UBR, DAWV3T \- **Katherine** JPLRZG \- **Katerinee**  XAYS2Y \- **Kathya** WMRUKV \- **Katia**  XB4HM4,  E92887 \- **Katya** 8DVDZC \- **Kenai**  7XRR7D \- **Kelly 3VA64M \- Kerry** JV4M3U, FNEAB4, JLCAW9 \- **Kevin**  FB5CLB \- **Kimberly** ZR8YJF \- **Kim W4MVK9- Kiriath**  24K8R8 \- **Kitzia** HVZSUK \- **Kevin 8GHZQ5 \- Karime AUB6XJ \- Kendra**  |
 | **L** |
-| EBC862 \- **Laila** 2WFKWY \- **Lainy**  6HAJFC, MTW6EY, 3JSZ6E, XRE63S, FTHR87, GDEP4Z, N3MF6K, Q6UC7G , HTZ424,ELGLPY, 7UPPRY \-**Laura** FED72D \- **Legna** YFF678 **\- Leilani** ENP68N \- **Leilany**  NGP3Q4 \-  **Lenin** 9GNVRV \- **Leon** 55QGR6, CBHD9N \- **Leonardo** M7PS49 \-  **Leonor** TE4967 \- **Lesli** Y6JME9, E22JQT, X8VAHT \- **Leslie** ZG5ZBZ, BTXU6S \- **Lesly** ZAX7PL \- **Letizia** MTB58U **\- Leticia**  RANETR **\- Leyla** CRWXDZ \- **Lian** W5HKDQ **\- Lidia** W3YVLV, SNXU8D \- **Lilian**  XZ5A7P \- **Liliana**  TRAGDN \- **Linda**  D96DBA, W3ZPUK \- **Linette** 9W8ZSS \- **Lisbet J7PAEG \- Lisette** 9BRDEG \- **Lisset** 95ZBRN \- **Lissette**  VPRKQA, EQYUEB \- \- **Lizbeth** 7BNX7W, M6XECA \- **Lizeth** JJ3L4Z \- **Lizzet** DSN67E \- **Lizzete** JVN4MW \- **Logan** YF2ENX \- **Louis** 2FB5UB \- **Lourdes**  AN4FG8 \- **Luan** XL8RSK \- **Lucero** ZFM8W6, F5Z27H \- **Lucia** KN7BSP, B9ELGM, UH9C9E 8CYDV9 \- **Luis** AZU86R, SYTYTU \- **Luisa** UWTZBJ,DQ7HBE, \- **Luz** |
+| EBC862 \- **Laila** 2WFKWY \- **Lainy**  6HAJFC, MTW6EY, 3JSZ6E, XRE63S, FTHR87, GDEP4Z, N3MF6K, Q6UC7G , HTZ424,ELGLPY, 7UPPRY \-**Laura** FED72D \- **Legna** YFF678 **\- Leilani** ENP68N \- **Leilany**  NGP3Q4 \-  **Lenin** 9GNVRV \- **Leon** 55QGR6, CBHD9N \- **Leonardo** M7PS49 \-  **Leonor** TE4967 \- **Lesli** Y6JME9, E22JQT, X8VAHT \- **Leslie** ZG5ZBZ, BTXU6S \- **Lesly** ZAX7PL \- **Letizia** MTB58U **\- Leticia**  RANETR **\- Leyla** CRWXDZ \- **Lian** W5HKDQ **\- Lidia** W3YVLV, SNXU8D \- **Lilian**  XZ5A7P \- **Liliana**  TRAGDN \- **Linda**  D96DBA, W3ZPUK \- **Linette** 9W8ZSS \- **Lisbet J7PAEG \- Lisette** 9BRDEG \- **Lisset** 95ZBRN \- **Lissette**  VPRKQA, EQYUEB \-**Lizbeth** 7BNX7W, M6XECA \- **Lizeth** JJ3L4Z \- **Lizzet** DSN67E \- **Lizzete** JVN4MW \- **Logan** YF2ENX \- **Louis** 2FB5UB \- **Lourdes**  AN4FG8 \- **Luan** XL8RSK \- **Lucero** ZFM8W6, F5Z27H \- **Lucia** KN7BSP, B9ELGM, UH9C9E 8CYDV9 \- **Luis** AZU86R, SYTYTU \- **Luisa** UWTZBJ,DQ7HBE, \- **Luz** |
 | **M** |
 | JYEF89 \- **Magali** BFFU5Q \- **Magdalena** A33PGG \- **Maira ELGLPY \-Margarita 6PHCHQ \-Maria** MKMR38 **\- Mara** GM5UZ6 \- **Maite 5AGTU8- Majetzi**  HMZ3AD, 75CQF3 \- **Manuel** XXYX8U \- **Marcelo** 4YDJ8D, FVYJ2H, W3AQ9D \- **Marco** A9U467, HCGEZ2 \- **Marcos** U3VAVW \- **Mareli**  FGJEJV \- **Marely** LTU3JQ,  RUYFGM, DBY6Z4, AZU86R \- **María** PFMXND, 3LX4CZ \- **Marian** JUPMS4, JBSBZL, SPMU3V, P79ZDH \- **Mariana** TUBLX3 \- **Maricela** 23RYUG \- **Maricruz** T8VYDC \- **Mariela** 5EEBMP \- **Marina** LV3YJU, 6B348Q, WLCJGV \- **Mario** 6G2Y54 \- **Marisol** 7WZ6CU, CF4UBR **\- Marlen**  UPVKFL **\- Marlene** SSMW9C \- **Marlon** Y6GLBD \- **Martha** HXR9QK \- **Mary** Z2PFT2, 54CXKN, Z2PFT2, PZBGYV \- **Martín** ​TKWWTU, 7M3MNC \- **Mauricio** 24NPWG \- **Mauro** BHKWUA \- **Maximiliano** TKJ7GY \- **Máximo** BHEFGR \- **Maya** QJV2T6 \- **Mayra** 2KBVYQ \- **Mayte** WESCS2 \- **Megan** 7UGZTJ \- **Melani**  W2CA3T, JWZJ9R, CM8RT8 \- **Melanie** EEDHP3 \- **Melisa**  3UA93V **Meredith**  5NKZKL, PVGZW9, 95Y7HN \- **Melissa**  MCNAW6 \- **Metzi** VZCC45, LVD3EW \- **Metzli**  DSN67E \- **Mia** FED72D \- **Michell** RPX2XG \- **Michelle** KXXUEB \- **Midori** XQWQS7, 4G7JK7, 92B2W3,77S9EC \- **Miguel** 7WX85K \- **Milay** 296PCT \- **Milton** UZK9Z4 \- **Miranda** 9BLSUT \- **Miriam** QY3VQ9 \- **Miroslava** E7MD3K \- **Mirna** 8HY6EJ \- **Misael** 4TG2S7, QGLTRC \- **Mónica**  MAT54P, KDTKR8 \- **Monserrat**  UFELAH \-  \- **Monserrath** F9TZFU \- **Montserrat** 57EYLG \- **Monzerrat** |
 | **N** |
@@ -2236,7 +2236,7 @@ YATFRA \- Jaimez
 VVXVRV \- Jahuey
 J6VTDU \- Janetzy
 HDUHXC \- Jarillo
-H8MKFQ \- Jeronim
+H8MKFQ \- Jeronimo
 7NSF65 \- Juárez
 XTGNQB \- Justo
 Z2PFT2 \-  Jimenez
@@ -2590,7 +2590,7 @@ NVA94H   \-  Urquiza
 UYSLT3 \- Ureña
 Z85GPC  \-  Urzua
 **V**
-GSKBMJ, U7GRLW, QC4WVW- Vázquez
+GSKBMJ, U7GRLW, QC4WVW, ME6AAR \- Vázquez
 KBL9AS \- Valadez
 CLQ8NT, XCHMUY \- Valdés
 TZXDBB, XZFTND  \-  Valdez
@@ -2601,7 +2601,6 @@ BTHEFM, P7ALHB, 37LNDP \- Valencia
 7FDNDL \- Valle
 AV5UAQ, P7PAUD \- Vallejo
 RMNQ7T ,  E92887 \-  Vargas
-ME6AAR \-  Vázquez
 EBAGVV, NBDGLB \- Vega
 CSSVLE, 92B2W3 \- Velasco
 JPYYZ2, J7WBD7 \- Velez
@@ -2619,11 +2618,9 @@ Z8YBVP, V2K3NW \- Vilchis
 D9GXLV,7V69QX  \-  Villalobos
  MB8M3H \- Villalon
 M8RMH9, KFWUSC, VMF7FH \- Villanueva
-MDTK49, Q92CDU \-  Villaseñor
-4QRXH7 \- Villaseñor
+MDTK49, Q92CDU, 4QRXH7-  Villaseñor
 7XMBB9 \- Villedas
-96DD2T  \-  Villegas
-F9TZFU  \-  Villegas
+96DD2T, F9TZFU-  Villegas
 8JH9PL \- Villorin
 PZBGYV \- Vivas
 **W**
