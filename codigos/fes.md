@@ -225,11 +225,11 @@
 
 | Código | Etiqueta | Origen |
 |---|---|---|
-| `BP8YXK` | Administración | doc |
-| `RZQRJ4` | Administración | doc |
-| `BDJ43Q` | Administración | doc |
-| `4DB2PC` | Administración | doc |
-| `G4G9C6` | Administración | doc |
+| `F3QGK2` | Administración | doc |
+| `RZQRJ4` | P8YXK | doc |
+| `BDJ43Q` | P8YXK | doc |
+| `4DB2PC` | P8YXK | doc |
+| `G4G9C6` | P8YXK | doc |
 | `C24B7W` | Conta | doc |
 | `9KKRES` | Conta | doc |
 | `W3FLD6` | Artes Visuales | doc |

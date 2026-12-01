@@ -399,6 +399,7 @@
 | `GNTMN6` | Química Farmacéutico Biológica | doc |
 | `ASGK4F` | Química Farmacéutico Biológica | doc |
 | `XLX3BE` | Química Farmacéutico Biológica | doc |
+| `U54DJC` | Química Farmacéutico Biológica | doc |
 | `K9W559` | Química Industrial | doc |
 | `3PXTU2` | Trabajo Social | doc |
 | `DNLR3P` | Trabajo Social | doc |

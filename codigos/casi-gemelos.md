@@ -290,6 +290,7 @@
 | `JMDE8U` | 28 | doc |
 | `UKLSY5` | 29 | doc |
 | `WZJWL5` | 30 | doc |
+| `U54DJC` | 30 | doc |
 | `E92887` | 1 | doc |
 | `7PDWCY` | 1 | doc |
 | `EHX8WQ` | 2 | doc |
