@@ -252,6 +252,7 @@
 | `6A43KN` | 3 | doc |
 | `3LX4CZ` | 4 | doc |
 | `LH4ZR3` | 5 | doc |
+| `RPYY72` | 5 | doc |
 | `BLQPXM` | 6 | doc |
 | `U243SW` | 7 | doc |
 | `BHEFGR` | 7 | doc |
