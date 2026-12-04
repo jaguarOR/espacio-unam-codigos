@@ -2,12 +2,11 @@
 
 Generado automáticamente por `scripts/sync_doc.py`. **No edites estos archivos a mano**: se sobrescriben en cada sincronización. Para aportar un código abre un [issue de aportación](../../../issues/new?template=aporte-codigo.yml).
 
-- Códigos del Google Doc: **5405**
+- Códigos del Google Doc: **5404**
 - Aportaciones vía GitHub: **22**
 
 | Sección | Códigos |
 |---|---:|
-| [Inicio](inicio.md) | 1 |
 | [Medallas secretas](medallas-secretas.md) | 9 |
 | [Carreras que ya no existen o cambiaron de nombre](carreras-que-ya-no-existen-o-cambiaron-de-nombre.md) | 9 |
 | [CCH](cch.md) | 17 |

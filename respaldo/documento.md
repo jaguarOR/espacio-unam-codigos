@@ -25,7 +25,6 @@
 
 **PASEN CÓDIGO DE SISTEMA ABIERTO**
 
-N6NCWX
 (Los códigos secretos fueron restaurados abajo, favor de seguir escribiendolos en las siguientes páginas
 
 **Disclaimer 1**: Prácticamente todos los códigos se han publicado en FB, este es más que nada un recopilatorio.  Los IG están en otra pestaña del documento en “Insta´s pa seguirnos”
@@ -1058,6 +1057,16 @@ Xenovenator espinosai, «el cazador extraño»: un dinosaurio con plumas hallado
 **CU1D4D0R3S**
 
 Gracias a quienes vigilan, hacen rondines, limpian y dan mantenimiento para que la UNAM sea un lugar seguro y bonito todos los días. Serie «Gracias a quienes nos cuidan». Idea de Sofía, Jorge Emilio y Miguel Ángel. Medalla secreta.
+
+**C0SM0S**
+
+Para Carlos Frenk, físico egresado de la Facultad de Ciencias de la UNAM y uno de los cosmólogos más importantes del mundo: ayudó a entender cómo se formaron las galaxias. Idea de Luis Antonio. Serie «Personajes de la UNAM». Medalla secreta.
+
+**C4RN3R0S**
+
+Para los Carneros, el equipo representativo de la Facultad de Medicina Veterinaria y Zootecnia: corazón y fuerza en la cancha. Idea de Diana. Serie «Mascotas de mi escuela». Medalla secreta.
+
+D4NZ0N2
 
 ¿Alguien tiene el código de la “startup"?
 
