@@ -1074,6 +1074,10 @@ Para Arturo Márquez, compositor del Danzón n.º 2, que la UNAM le encargó y l
 
 Para quien se metió al salón o al edificio equivocado… y se dio cuenta a media clase. Medalla meme. Idea de Christian Yahel. Solo se gana con su código secreto.
 
+**M4T40FUN**
+
+Para Eduardo Mata, director de orquesta que encabezó la OFUNAM y la llevó a sonar entre las grandes. Idea de Luis Antonio. Serie «Personajes de la UNAM». Medalla secreta.
+
 ¿Alguien tiene el código de la “startup"?
 
 **No deberías estar estudiando:** Quedarse una hora con la página de Espacio UNAM abierta Pd:si la pestaña se queda quieta más de 15 minutos sin moverte, el tiempo de reinicia.
