@@ -85,6 +85,7 @@
 | `NC53MT` | Diseño Gráfico | doc |
 | `Z9D3BT` | Diseño Gráfico | doc |
 | `T7XCPM` | Diseño Gráfico | doc |
+| `S67WG4` | Diseño Gráfico | doc |
 | `JE8MNE` | Enseñanza de Inglés ‘como Lengua Extranjera | doc |
 | `TVPG8X` | Enseñanza de Francés como Lengua Extranjera | doc |
 | `G45DBK` | Enseñanza de Español como Lengua Extranjera | doc |

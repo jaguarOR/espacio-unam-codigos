@@ -13,7 +13,7 @@
 
 **Se creó un repositorio en github y una pagina web  para buscar de forma más sencilla los códigos**
 
-[**https\://jaguaror.github.io/espacioLKAE3D-unam-codigos/**](https://jaguaror.github.io/espacio-unam-codigos/)
+[**https\://jaguaror.github.io/espahttps://docs.google.com/spreadsheets/d/1SvWsZoNucry4\_kdDRg472s3KdWpfSO0qfrXBOsQd2rA/edit?usp=sharingcioLKAE3D-unam-codigos/**](https://jaguaror.github.io/espacio-unam-codigos/)
 
 [**https\://github.com/jaguarOR/espacio-unam-codigos/tree/main**](https://github.com/jaguarOR/espacio-unam-codigos/tree/main)
 
@@ -1360,7 +1360,7 @@ Las medallas de carreras con menos de 500 personas en Espacio ahora brillan con 
 
 **Sociología:** 46Q2KK, 7UHFHJ, XT3Z2W, SPN24H, WW36CR
 
-**Diseño Gráfico:**  BAK93R, HM8VPD, SJHBNY , NC53MT, Z9D3BT, T7XCPM
+**Diseño Gráfico:**  BAK93R, HM8VPD, SJHBNY , NC53MT, Z9D3BT, T7XCPM,S67WG4
 
 **Enseñanza de Inglés ‘como  Lengua Extranjera:** JE8MNE,
 
