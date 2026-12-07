@@ -3559,9 +3559,6 @@ fAlguien borró las otras pestañas y no las puedo restaurar, pueden volver a po
 
 # **CÓDIGO CORRECTO: : CFLQMC**
 
-**Estimados compañeros que estudian en el CEPHCIS Merida e Instituto de Investigaciones en Ecosistemas y Sustentabilidad . Agréguenme porfa: 6WSK45**
-**AMISTAD NADIE ESTÁ EN ESA CARRERA ACTUALMENTE**
-
 **Hola Compañeros de Bachillerato a Distancia e Instituto de Investigaciones en Ecosistemas y Sustentabilidad (), ¿Podrían agregarme por favor? Graciaaas \<3**
 **4C7WHL**
 

@@ -2,7 +2,7 @@
 
 Generado automáticamente por `scripts/sync_doc.py`. **No edites estos archivos a mano**: se sobrescriben en cada sincronización. Para aportar un código abre un [issue de aportación](../../../issues/new?template=aporte-codigo.yml).
 
-- Códigos del Google Doc: **5404**
+- Códigos del Google Doc: **5403**
 - Aportaciones vía GitHub: **22**
 
 | Sección | Códigos |
@@ -23,6 +23,6 @@ Generado automáticamente por `scripts/sync_doc.py`. **No edites estos archivos 
 | [Cazadora de mitos](cazadora-de-mitos.md) | 15 |
 | [Compa de banca](compa-de-banca.md) | 210 |
 | [Otros](otros.md) | 2 |
-| [Grupo de WhatsApp](grupo-de-whatsapp.md) | 304 |
+| [Grupo de WhatsApp](grupo-de-whatsapp.md) | 303 |
 | [Anuncios de la comunidad](anuncios-de-la-comunidad.md) | 101 |
 | [Por favor Instituto de Investigaciones en Ecosistemas y Sustentabilida](por-favor-instituto-de-investigaciones-en-ecosistemas-y-sustentabilida.md) | 4 |
