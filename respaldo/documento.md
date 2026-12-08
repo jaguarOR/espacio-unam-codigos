@@ -1448,7 +1448,7 @@ Tecnología:
 
 Ingeniería química: **WNYKCD, 8HVPLY, DQ5KTT, J5NJ47,  ME6AAR, D99CEH, XAYS2Y**
 
-Farmacia: **3C99SZ , VUGKWY, VBL7L6 , 7AAN8J**
+Farmacia: **VUGKWY**, **3C99SZ, VBL7L6**
 
 Química Industrial: **K9W559,, FTJ9YB**
 
