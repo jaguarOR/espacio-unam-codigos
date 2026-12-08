@@ -13,7 +13,7 @@
 
 **Se creó un repositorio en github y una pagina web  para buscar de forma más sencilla los códigos**
 
-[**https\://jaguaror.github.io/espahttps://docs.google.com/spreadsheets/d/1SvWsZoNucry4\_kdDRg472s3KdWpfSO0qfrXBOsQd2rA/edit?usp=sharingcioLKAE3D-unam-codigos/**](https://jaguaror.github.io/espacio-unam-codigos/)
+[**https\://jaguaror.github.io/espacioLKAE3D-unam-codigos/**](https://jaguaror.github.io/espacio-unam-codigos/)
 
 [**https\://github.com/jaguarOR/espacio-unam-codigos/tree/main**](https://github.com/jaguarOR/espacio-unam-codigos/tree/main)
 
@@ -2741,7 +2741,7 @@ SSD55C \- Zunun
 ***4 G73Z9E AUB6XJ, 79NL4H***
 ***5  W4MVK9***
 ***6*** **T4MZ7UF, 9R45UR**
-***7***  **K8KLF2 BW67DM**
+***7***  **K8KLF2**
 ***8 4C7WHL, 45KGQP,*** **6V5N3Q, BASB5W**
 ***9 5D4C6P,  YFF678***
 ***10 WEP2HC***
