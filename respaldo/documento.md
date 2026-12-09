@@ -1796,7 +1796,7 @@ Teatro y actuación: **DNX7NY**
 
 *CNYN(Centro de Nanociencias y Nanotecnología) (Ensenada):*
 
-Nanotecnología: **BXCKLK**
+Nanotecnología: BXCKLK
 
 ###
 
