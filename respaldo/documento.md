@@ -1,7 +1,7 @@
 <!-- Copia saneada de https://docs.google.com/document/d/1o8UgQYTTjpBznUktuLK0WDKmX9nV4Ao2UIWs1MJQ2-s/edit
      Generada automáticamente. Se omiten imágenes, cuentas de Instagram y enlaces de WhatsApp. -->
 
-#### Códigos para platinar Espacio UNAM {#códigos-para-platinar-espacio-unam}
+#### \|Códigos para platinar Espacio UNAM {#|códigos-para-platinar-espacio-unam}
 
 **Muchas gracias a toda la comunidad de la UNAM por cooperar en la creación de este documento, cada carrera es importante en la universidad y ustedes son importantes, ¡a seguir obteniendo los códigos\! \- Etmis**
 
@@ -48,7 +48,7 @@
 **Disclaimer 10:** Los códigos resaltados, subrayados o con otro color de letra, se tomarán como erróneos y **SERÁN ELIMINADOS**. (exceptuando la sección de Pokemones muy difíciles
 ***¡Esta persona está spameando su código en prácticamente todas las carreras poco comunes, aguas\!: ZGK 37\- Al que se le cache spameando su código, será borrado. No sean NyEs***ÍNDICES
 
-[Códigos para platinar Espacio UNAM](#códigos-para-platinar-espacio-unam)
+[Códigos para platinar Espacio UNAM](#|códigos-para-platinar-espacio-unam)
 
 [Medallas secretas](#medallas-secretas)
 
