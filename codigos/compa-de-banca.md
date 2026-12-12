@@ -176,7 +176,7 @@
 | `Z7V2DL` | OPTOMETRÍA ENES LEÓN 2023 | doc |
 | `6DXUFC` | ESTUDIOS LATINOAMERICANOS 2023 | doc |
 | `HENQS4` | 2023 | doc |
-| `3WLQSH` | FI 2019 | doc |
+| `3WLQSH` | FI - CU 2019 | doc |
 | `UM2YKB` | FI 2021 | doc |
 | `V569QT` | 2025 | doc |
 | `ZVD8Z4` | Facultad de Odontología Cirujano Dentista / 2023 | doc |
