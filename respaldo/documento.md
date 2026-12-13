@@ -1084,6 +1084,8 @@ F3M3N1L
 
 PUM4PL4T4
 
+D1V4N
+
 ¿Alguien tiene el código de la “startup"?
 
 **No deberías estar estudiando:** Quedarse una hora con la página de Espacio UNAM abierta Pd:si la pestaña se queda quieta más de 15 minutos sin moverte, el tiempo de reinicia.
@@ -1123,7 +1125,7 @@ Enseñanza de  italiano como Lengua Extranjera / FES ACATLÁ y N: **SXFJVK**
 
 Estudios Sociales y Gestión Local  /ENES Morelia: **G5ZJ2S**
 
-Literatura Intercultural / ENES Morelia:
+Literatura Intercultural / ENES un Morelia:
 
 Comunicación Gráfica **GKBNW8**
 
@@ -1600,7 +1602,7 @@ Fisioterapia: **LRYEUK, 3TGEAC, G9HCLW, UB6DHX, PQVC7E**
 
 Investigación Biomédica Básica:  **YB7DRB, QKQC8H, S7H7BF**
 
-Médico Cirujano: E7METL, **ELGLPY**, **DH5LMV, KVJNQD,**  **NU9ED2, NN2BAN, HXNPTW, 8VA22G, 8B7XR6, H97KQ2, XB4HM4, Z5B27L, UL6QXT, J4QES4, ZV7JT3, 6NFGQN,VVG2NM, 8YFL8T, FHTEF8, DBY6Z4  NMMG83, 8RYZLX, ZWB5GG, BVX339, SHYLDR, GNPVXS, AX92JQ, GTMTH9, HLTR92, BTJWYA, 37SGX9, S6YQL2, 6GKXF9, BBHUBB, V9RX8Z, PNXKWW, SEQ3QG, SYTYTU**
+Médico Cirujano: E7METL, **ELGLPY**, **DH5LMV, KVJNQD,**  **NU9ED2, NN2BAN, HXNPTW, 8VA22G, 8B7XR6, H97KQ2, XB4HM4, Z5B27L, UL6QXT, J4QES4, ZV7JT3, 6NFGQN,VVG2NM, 8YFL8T, FHTEF8, DBY6Z4  NMMG83, 8RYZLX, ZWB5GG, BVX339, SHYLDR, GNPVXS, AX92JQ, GTMTH9, HLTR92, BTJWYA, 37SGX9, S6YQL2, 6GKXF9, BBHUBB, V9RX8Z, PNXKWW, SEQ3QG, SYTYTU, C5VHET**
 
 Neuro: **S6K38H**, **U7FQVT,** CSSVLE
 
@@ -2051,7 +2053,7 @@ ECBFSC \- Cerrillos
 27NGUN, YX23L5 \- Caballero
 AX92JQ   \- Cabello
 UZJXUG \- Canales
-JNFJKW, 89JNM3, VUGKWY, BAG289H, RZ6XRU, 7UPPRY- Camacho
+JNFJKW, 89JNM3, VUGKWY, BAG289H, RZ6XRU, 7UPPRY \- Camacho
 MKKV83 \- Camarillo
 7STSNM- Canseco
 ERZJXP \- Camargo
@@ -2063,7 +2065,7 @@ JD5K22 \- Cambrón
 QGZ72B  \-  Carbajal
 FKWYFZ, EE55CC, GAVUGY \- Cárdenas
 V3HNZA, Cardoso
-QBBH56 , GTMTH9-  Carmona
+QBBH56 , GTMTH9 \-  Carmona
 T4LFVJ  \-  Carpio
 SZEXJ3  \-  Carrada
 E377RP  \-  Carreón
@@ -2085,7 +2087,7 @@ X3TE7F \- Cervantes
 TVPG8X \- Chantes
 DQ5KTT \- Chacón
 TUBLX3 \- Chaparro
-B4P9YP , VUGKWY-  Chavez
+B4P9YP , VUGKWY \-  Chavez
 MHLNQF, PH2SKG  \-  Chávez
 HU9HCY \- Chaveste
 WVHDYS  \-  Cholula
@@ -2103,7 +2105,7 @@ MVNWXC \- Colorado
 9TSJ9S \- Colin
 3D6VW4  \-  Cordero
 B9ELGM \- Correa
-CCRE6J- YLDZQJ \- Corona
+CCRE6J,- YLDZQJ \- Corona
 V2AU6W \- Coronado
  FYZLQT, ZAZBK8, NLX7FH  \-  Cortes
 XT2GKJ  \-  Cortés
@@ -2126,7 +2128,7 @@ XCWUT3 \- De la Paz
 Z7YS6K \- De la Rosa
 ZUW2TP \- De la Vega
 XJE3HZ \- De Los Santos
-MAVVEW, SPMU3V,EDWUCZ, 7TUCT5- Delgado
+MAVVEW, SPMU3V, EDWUCZ, 7TUCT5 \- Delgado
 Q78WJ7- Delgado Loaiza
 MJLMS9 \- De Jesus ( Si va sin acento)
 QDXBQ9 \- De Jesus
@@ -2141,10 +2143,10 @@ QC4WVW **\-** Díaz
 B9ELGM, JDHWGM \- Diego
 UWTZBJ \- Del Valle
 WZ73LP \- Diosdado
-SE28C2-Dorantes
-J4MQAK, FTJ9YB, W3AQ9D- Domínguez
+SE28C2 \- Dorantes
+J4MQAK, FTJ9YB, W3AQ9D \- Domínguez
 8QFQER \- Dominguez (sin acento)
-42W58A- De Paula
+42W58A \- De Paula
 X2UKCH \- Duque
 E3ADVA \- Duarte
 XRRLDC \- Durán
@@ -2166,13 +2168,13 @@ ACZ97F \- Espinobarros
 CSYUZN, BPY827, Z9D3BT \- Espinosa
 Y6JME9  \-  Espinoza
 7X35U4 \- Espiridion
-DVL3JC, H5G886- Esquivel
+DVL3JC, H5G886 \- Esquivel
 ZUAMAT  \-  Estrada
 W57TBG \- Estrella
 FKF73M \- Eusevio
 2FB5UB \- Escartin
 YPHDQH \- Enciso
-BB5CVG- Enriquez
+BB5CVG \- Enriquez
 LDGQ8R \- Elizarraraz
 68QU64 \-  Evaristo
 
@@ -2185,7 +2187,7 @@ BVX339, E7MD3K, M7ABXK, 3BAUAL, CEB2F7, A5SBJD, XLWSAA \- Flores
 U243SW  \-  Fragoso
 WLW4WT \- Franco
 KLLK4N, SNPFDC \- Fernández
-DFTXBL- Fernández de Lara
+DFTXBL \- Fernández de Lara
 R7ZS2S \- Filomeno
 R3PD59 \- Florián
 DUP9YP  \-  Fuentes
@@ -2195,14 +2197,14 @@ JDHWGM \- Geronimo
 7Y9LVV \- Galindo
 RPX2XG, JJ3E4V \- Galicia
 N7RKPL, 9X7TGT, V8SF6Z \- Galván
-EQBXZA. Galvez
+EQBXZA,. \- Galvez
 X3DZYF  \-  Gallardo
 TEQN9R  \-  Gallegos
 LJWZXM  \-  Gallegos
 QLDMEH  \-  Gámez
 9U3QWM \- Garavito
 S785KG, M3SNLV, SB3S58, P992QH \-Garcia
-GHSX27, JV4M3U, FA7FL7, MXA4B9, AQQ37Y, 4A4LJJ,  J5HYY2, RVUWJH Y8MU54 \-  García
+GHSX27, JV4M3U, FA7FL7, MXA4B9, AQQ37Y, 4A4LJJ,  J5HYY2, RVUWJH, Y8MU54 \-  García
 325FC5 \- Garduño
 8MT3SY  \-  Garduño
 27ZGCW, SYULLG \- Garrido
@@ -2218,7 +2220,7 @@ GR5YLN  \-  Gines
 JUBN3N, VZ36RJ, FHQXMQ, YHGX39,
 G73Z9E \- Gómez
 UGMELT \- Gómez
-WAFZM, Q25JJU, XAYS2Y, XZ5A7P,YFJFHK  \- González
+WAFZM, Q25JJU, XAYS2Y, XZ5A7P, YFJFHK  \- González
 4CYKPC \- Gracios
 KJ6ZGE, 7Y4N48- Grande
 KDTKR8, XXYX8U, 4JQBNS, PFMXND  \-  Granados
@@ -2229,8 +2231,8 @@ SSGL8J  \-  Guerra
 4QSM4X, 3WLQSH, RPB6QW, W2CA3T  \-  Guerrero
 MZ3SCJ \- Guevara
 XZBWUT  \-  Guillen
-SQP3HF, 6S9FH3, JAJAFK, 2B9BEB, 38V3T6  6S9FH3, CY5CX8 \-  Gutiérrez
-NQK8TW, 8CYDV9- Guillermo
+SQP3HF, 6S9FH3, JAJAFK, 2B9BEB, 38V3T6,  6S9FH3, CY5CX8 \-  Gutiérrez
+NQK8TW, 8CYDV9 \- Guillermo
 WCB38 \- Guijosa
 9ZHNXC \- Guzmán6
 WESCS2 \- Guajardo
@@ -2238,7 +2240,7 @@ WESCS2 \- Guajardo
 MKMR38 \- Guzmán
 **H**
 RKUDH3, 6QTNCX, Z42WRW, 3LX4CZ,  B63GTY, 9XJE2P-  Hernandez
-FDSTL4, H6U52K, ZUACTS , BXAMZP, LH2NV7, AZU86R-  Hernández
+FDSTL4, H6U52K, ZUACTS , BXAMZP, LH2NV7, AZU86R \-  Hernández
 36562B, TNHMSN, 2AVJJ6, HR5TVK, LGS4DX \- Herrera
 XV6KAN \- Heredia
 3VQ66U \- Hubert
@@ -2298,12 +2300,12 @@ XJ65S3- LEZAMA
 EF38ST, BFFU5Q \- Lira
 3EMQCQ \- Lizardi
 62CSXD  \-  Longino
-5WL3J2, 62MWGU, G24KEY, MXA4B9, HPGXDE, BHXKZL, NWANYF,ER4UV5, CY6ATS, 3C5MX2 \- López
+5WL3J2, 62MWGU, G24KEY, MXA4B9, HPGXDE, BHXKZL, NWANYF, ER4UV5, CY6ATS, 3C5MX2 \- López
 8GHZQ5 \- Lopez (sin acento)
 H6ET8G, T5ARSK  \-  Lozano
 MTB58U \- Luciano
 56XQJ8 \- Luengas
-S5VEZU-Luna
+S5VEZU \- Luna
 6NFGQN, MVNWXC, 3VYPYG \- Luna
 9MSMMY \- Lujan
 ER4UV5, 38V3T6 \- lugo
