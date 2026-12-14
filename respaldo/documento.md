@@ -1078,13 +1078,29 @@ Para quien se metió al salón o al edificio equivocado… y se dio cuenta a med
 
 Para Eduardo Mata, director de orquesta que encabezó la OFUNAM y la llevó a sonar entre las grandes. Idea de Luis Antonio. Serie «Personajes de la UNAM». Medalla secreta.
 
-B0L34D0R
+**B0L34D0R**
 
-F3M3N1L
+Gracias a los boleadores de la Facultad de Derecho, que por décadas han dejado impecables los zapatos de generaciones enteras antes de una exposición, un examen o una audiencia. Serie «Gracias a quienes nos cuidan». Idea de Maricela y César Jared. Medalla secreta.
 
-PUM4PL4T4
+**F3M3N1L**
 
-D1V4N
+Para el equipo femenil de Pumas, que juega con garra azul y oro y abre camino a las niñas y jóvenes que sueñan con el futbol. Idea de Diana Monserrat. Medalla secreta.
+
+**PUM4PL4T4**
+
+Para el Puma de Plata, el máximo premio del FICUNAM, el Festival Internacional de Cine UNAM, que cada año trae a la Universidad cine de todo el mundo. Idea de Pedro Yabal y Adrián. Medalla secreta.
+
+**D1V4N**
+
+En honor a Sigmund Freud y al diván del psicoanálisis, para la comunidad de Psicología: escuchar también es ciencia. Idea de Juan Pablo. Medalla secreta.
+
+**UN4MS4T**
+
+En los años noventa la UNAM diseñó y construyó sus propios satélites, los UNAMSAT: la ingeniería universitaria también llegó al espacio. Idea de Ángel. Medalla secreta.
+
+**R4CH1T4**
+
+Para quienes entran a Espacio aunque sea un minuto, solo para no perder la racha. Medalla meme. Idea de Abel. Solo se gana con su código secreto.
 
 ¿Alguien tiene el código de la “startup"?
 
@@ -1125,7 +1141,7 @@ Enseñanza de  italiano como Lengua Extranjera / FES ACATLÁ y N: **SXFJVK**
 
 Estudios Sociales y Gestión Local  /ENES Morelia: **G5ZJ2S**
 
-Literatura Intercultural / ENES un Morelia:
+Literatura Intercultural / ENES Morelia:
 
 Comunicación Gráfica **GKBNW8**
 
@@ -1863,15 +1879,15 @@ SGHGQT \- **Hiram**
 T4CVFZ, 6DULNS \- **Hugo**
 L9A6EJ \- **Humberto** 6A755S **\- Hansel** |
 | **I** |
-| CP69HF, EGRGG2 \- **Ian**  ZH8RDP \- **Iann**  JQZR96 \- **Idalia** M7J8JU \- **Ihsahn**  UP638M \- **Iker** R3Y27V \- **Ikki** U54DJC \- **Ilse** QUQ7A4 \- **Imanol** PW5KSH \- **Indra** NQQBE5, UEYXQY \- **Ingrid** XAYS2Y \- **Irais** M2P8C9 \- **Irán** 8C9ST8 \- **Irene** 7Y9LVV **\- Irene**  NDB5AU \- **Iris** FF9N3A \- **Irvin** X2UKCH \- **Irving** EGGBNP, LV6ACX **\- Isaac** JBSBZL**,** KBL9AS, XLWSAA **\- Isabel** NZCWBW \- **Isabella** NN2BAN, 5NP88H, HB9TUV \- **Isis** EC2MCG \- **Ismael** PQ8SMT \- **Ismerai** XMKRM8 \- **Israel**  AQK9HC \- **Istvan** ZCAWGA \- **Italy** 6ZBET4 \- **Itsani** 7GADBP \- **Itza** 8JH9PL, BDJ43Q \- **Itzel** DHXMPS, 2VLF4M, T827MU \- **Ivan** YN2FFY, 82H488, URT7XH, 4TYNFK \- **Ivonne** YR3TKQ \- **Ixchel** WARSUJ**\- Inés**  DX388V **\- Iliana** UVJ83P **\- Izébel**  JXVZDU**\- Ilani** |
+| CP69HF, EGRGG2 \- **Ian**  ZH8RDP \- **Iann**  JQZR96 \- **Idalia** M7J8JU \- **Ihsahn**  UP638M \- **Iker** R3Y27V \- **Ikki** U54DJC \- **Ilse** QUQ7A4 \- **Imanol** PW5KSH \- **Indra** NQQBE5, UEYXQY \- **Ingrid** XAYS2Y \- **Irais** M2P8C9 \- **Irán** 8C9ST8 \- **Irene** 7Y9LVV **\- Irene**  NDB5AU \- **Iris** FF9N3A \- **Irvin** X2UKCH \- **Irving** EGGBNP, LV6ACX **\- Isaac** JBSBZL**,** KBL9AS, XLWSAA **\- Isabel** NZCWBW \- **Isabella** NN2BAN, 5NP88H, HB9TUV \- **Isis** EC2MCG \- **Ismael** PQ8SMT \- **Ismerai** XMKRM8 \- **Israel**  AQK9HC \- **Istvan** ZCAWGA \- **Italy** 6ZBET4 \- **Itsani** 7GADBP \- **Itza** 8JH9PL, BDJ43Q \- **Itzel** DHXMPS, 2VLF4M, T827MU \- **Ivan** YN2FFY, 82H488, URT7XH, 4TYNFK \- **Ivonne** YR3TKQ \- **Ixchel** WARSUJ**\- Inés  DX388V \- Iliana** UVJ83P **\- Izébel**  JXVZDU**\- Ilani** |
 | **J** |
-| FA7FL7, MG9MBE, VQT3ZX \- **Jacqueline**  BPY827 **\- Jaqueline** ZAZBK8 \- **Jade** 6S9FH3 \- **Jael** BXAMZP, QERZ9Y \- **Jair** G5VSUZ, SEQ3QG \- **Janet** BV6XE8 \- **Janette** ASFT6Z **\- Jared** XCDN8J \- **Jasiel** 3AHQQ8 \- **Jatziri** 9JUXJP, 8CYDV9 \- **Javier** V7QEMW, VD522A \- **Jazmin** 89G6U2 \- **Jean** BHJJJA \- **Jeison** 4WKRNM \- **Jenifer** ZV7JT3, BELPYW, JJ3E4V, PHKTN2- **Jennifer** G9HCLW- **Jenny** GSWGUF, KRYNU4**\- Jeremy** ZHSJL4 \- **Jesica** 8YFL8T, YYSEV5 \- **Jessica** 4DTUW6 **\- Jesua** XH2446 \- **Jeshua**  6QTNCX, LCGMTK, WKT9XN, UFEUD2 \- **Jesús** ZEDTNW, ZQRPGW \- **Jimena** ATVRUU \- **Joan** VZ4TY9 \- **Joana** 7U3R9D \- **Joanna** T9UJMP \- **Joaquín**  U9ZV92 \- **Job**  J5HYY2 \- **Jocelyn** CU6X4E, BP4BSQ \- **Joel** MMTHB4, H4LK2K \- **Johan**  ASGK4F \- **Johanna**  RZ3FZJ **Jhoanna** V4LUEE \- **Johenna** MKH4HC, 4NGH85, QXVWPA \- **Jonatan** 8T9YUR \- **Jonathan** JUDSPC**\- Jhonathan (sí, con dos h)** X3TE7F, BK3FVG \- **Jorge** D8VY2V \- **Josceline** JNUXUA, ZE3R39, X4BZBK, RKUDH3, K7AFKF, JN42QP, RKUDH3 \- **José**  74KTUS \- **Joselyn** KRN9CS, LKAE3D \- **Josh tuua** 8QFQER, 8ZEKK9 **Joshua** K8KLF2, G2SQMG \- **Josué** FL5998 \- **Jothan** HQX32E \- **Jovany** H3DW2S, B54D8Z, \-B63GTY, WWTRWU **Juan** R9DENV, CSZCKD \- **Judith** SSGL8J, M3SNLV \- **Julia** QE4UEL, 99YS7A \- **Julian**  9DT7WG \- **Juliana** UN34WK \- **Julieta** 7GW9UE **\- Julieta** CA469K \- **Julio** |
+| FA7FL7, MG9MBE, VQT3ZX \- **Jacqueline**  BPY827 **\- Jaqueline** ZAZBK8 \- **Jade** 6S9FH3 \- **Jael** BXAMZP, QERZ9Y \- **Jair** G5VSUZ, SEQ3QG \- **Janet** BV6XE8 \- **Janette** ASFT6Z **\- Jared** XCDN8J \- **Jasiel** 3AHQQ8 \- **Jatziri** 9JUXJP, 8CYDV9 \- **Javier** V7QEMW, VD522A \- **Jazmin** 89G6U2 \- **Jean** BHJJJA \- **Jeison** 4WKRNM \- **Jenifer** ZV7JT3, BELPYW, JJ3E4V, PHKTN2- **Jennifer** G9HCLW- **Jenny** GSWGUF, KRYNU4**\- Jeremy** ZHSJL4 \- **Jesica** 8YFL8T, YYSEV5 \- **Jessica** 4DTUW6 **\- Jesua** XH2446 \- **Jeshua**  6QTNCX, LCGMTK, WKT9XN, UFEUD2 \- **Jesús** ZEDTNW, ZQRPGW \- **Jimena** ATVRUU \- **Joan** VZ4TY9 \- **Joana** 7U3R9D \- **Joanna** T9UJMP \- **Joaquín**  U9ZV92 \- **Job**  J5HYY2 \- **Jocelyn** CU6X4E, BP4BSQ \- **Joel** MMTHB4, H4LK2K \- **Johan**  ASGK4F \- **Johanna**  RZ3FZJ **Jhoanna** V4LUEE \- **Johenna** MKH4HC, 4NGH85, QXVWPA \- **Jonatan** 8T9YUR \- **Jonathan** JUDSPC**\- Jhonathan (sí, con dos h)** X3TE7F, BK3FVG \- **Jorge** D8VY2V \- **Josceline** JNUXUA, ZE3R39, X4BZBK, RKUDH3, K7AFKF, JN42QP, RKUDH3 \- **José**  74KTUS \- **Joselyn** KRN9CS, LKAE3D \- **Josh tuua** 8QFQER, 8ZEKK9 **Joshua** K8KLF2, G2SQMG \- **Josué** FL5998 \- **Jothan** HQX32E \- **Jovany** H3DW2S, B54D8Z, B63GTY, WWTRWU **Juan** R9DENV, CSZCKD \- **Judith** SSGL8J, M3SNLV \- **Julia** QE4UEL, 99YS7A \- **Julian**  9DT7WG \- **Juliana** UN34WK \- **Julieta** 7GW9UE **\- Julieta** CA469K \- **Julio** |
 | **K** |
 | C4CR5W \- **Kai** S6FD5B, VV4X6H, 79LV2Z \- **Karen** KZUHQL, V8NSTH \- **Karina** BE5FU9, PYDJVG, VQW8C2, QXN8JQ, 4GVFW , FFWLPX, 8EJFYT, GTMTH9, CEB2F7, YTGL83, 2KC976 \- **Karla** 84HDNQ, WUJNCD \- **Karime** DL95TY \- **Karlo** ZLK3YB \- **Karol**  J4MQAK- **Katerine**  CF4UBR, DAWV3T \- **Katherine** JPLRZG \- **Katerinee**  XAYS2Y \- **Kathya** WMRUKV \- **Katia**  XB4HM4,  E92887 \- **Katya** 8DVDZC \- **Kenai**  7XRR7D \- **Kelly 3VA64M \- Kerry** JV4M3U, FNEAB4, JLCAW9 \- **Kevin**  FB5CLB \- **Kimberly** ZR8YJF \- **Kim W4MVK9- Kiriath**  24K8R8 \- **Kitzia** HVZSUK \- **Kevin 8GHZQ5 \- Karime AUB6XJ \- Kendra**  |
 | **L** |
 | EBC862 \- **Laila** 2WFKWY \- **Lainy**  6HAJFC, MTW6EY, 3JSZ6E, XRE63S, FTHR87, GDEP4Z, N3MF6K, Q6UC7G , HTZ424, ELGLPY, 7UPPRY \-**Laura** FED72D \- **Legna** YFF678 **\- Leilani** ENP68N \- **Leilany**  NGP3Q4 \-  **Lenin** 9GNVRV \- **Leon** 55QGR6, CBHD9N \- **Leonardo** M7PS49 \-  **Leonor** TE4967 \- **Lesli** Y6JME9, E22JQT, X8VAHT \- **Leslie** ZG5ZBZ, BTXU6S \- **Lesly** ZAX7PL \- **Letizia** MTB58U **\- Leticia**  RANETR **\- Leyla** CRWXDZ \- **Lian** W5HKDQ **\- Lidia** W3YVLV, SNXU8D \- **Lilian**  XZ5A7P \- **Liliana**  TRAGDN \- **Linda**  D96DBA, W3ZPUK \- **Linette** 9W8ZSS \- **Lisbet** J7PAEG **\- Lisette** 9BRDEG \- **Lisset** 95ZBRN \- **Lissette**  VPRKQA, EQYUEB \-**Lizbeth** 7BNX7W, M6XECA \- **Lizeth** JJ3L4Z \- **Lizzet** DSN67E \- **Lizzete** JVN4MW \- **Logan** YF2ENX \- **Louis** 2FB5UB \- **Lourdes**  AN4FG8 \- **Luan** XL8RSK \- **Lucero** ZFM8W6, F5Z27H \- **Lucia** KN7BSP, B9ELGM, UH9C9E, 8CYDV9 \- **Luis** AZU86R, SYTYTU \- **Luisa** UWTZBJ, DQ7HBE, \- **Luz** |
 | **M** |
-| JYEF89 \- **Magali** BFFU5Q \- **Magdalena** A33PGG \- **Maira ELGLPY \-Margarita** 6PHCHQ **\-Maria** MKMR38 **\- Mara** GM5UZ6 \- **Maite** 5AGTU8**\- Majetzi**  HMZ3AD, 75CQF3 \- **Manuel** XXYX8U \- **Marcelo** 4YDJ8D, FVYJ2H, W3AQ9D \- **Marco** A9U467, HCGEZ2 \- **Marcos** U3VAVW \- **Mareli**  FGJEJV \- **Marely** LTU3JQ,  RUYFGM, DBY6Z4, AZU86R \- **María** PFMXND, 3LX4CZ \- **Marian** JUPMS4, JBSBZL, SPMU3V, P79ZDH \- **Mariana** TUBLX3 \- **Maricela** 23RYUG \- **Maricruz** T8VYDC \- **Mariela** 5EEBMP \- **Marina** LV3YJU, 6B348Q, WLCJGV \- **Mario** 6G2Y54 \- **Marisol** 7WZ6CU, CF4UBR **\- Marlen**  UPVKFL **\- Marlene** SSMW9C \- **Marlon** Y6GLBD \- **Martha** HXR9QK \- **Mary** Z2PFT2, 54CXKN, Z2PFT2, PZBGYV \- **Martín** ​TKWWTU, 7M3MNC \- **Mauricio** 24NPWG \- **Mauro** BHKWUA \- **Maximiliano** TKJ7GY \- **Máximo** BHEFGR \- **Maya** QJV2T6 \- **Mayra** 2KBVYQ \- **Mayte** WESCS2 \- **Megan** 7UGZTJ \- **Melani**  W2CA3T, JWZJ9R, CM8RT8 \- **Melanie** EEDHP3 \- **Melisa**  3UA93V **Meredith**  5NKZKL, PVGZW9, 95Y7HN \- **Melissa**  MCNAW6 \- **Metzi** VZCC45, LVD3EW \- **Metzli**  DSN67E \- **Mia** FED72D \- **Michell** RPX2XG \- **Michelle** KXXUEB \- **Midori** XQWQS7, 4G7JK7, 92B2W3, 77S9EC \- **Miguel** 7WX85K \- **Milay** 296PCT \- **Milton** UZK9Z4 \- **Miranda** 9BLSUT \- **Miriam** QY3VQ9 \- **Miroslava** E7MD3K \- **Mirna** 8HY6EJ \- **Misael** 4TG2S7, QGLTRC \- **Mónica**  MAT54P, KDTKR8 \- **Monserrat**  UFELAH \-  \- **Monserrath** F9TZFU \- **Montserrat** 57EYLG \- **Monzerrat** |
+| JYEF89 \- **Magali** BFFU5Q \- **Magdalena** A33PGG \- **Maira ELGLPY \-Margarita** 6PHCHQ **\-Maria** MKMR38 **\- Mara** GM5UZ6 \- **Maite** 5AGTU8**\- Majetzi**  HMZ3AD, 75CQF3 \- **Manuel** XXYX8U \- **Marcelo** 4YDJ8D, FVYJ2H, W3AQ9D \- **Marco** A9U467, HCGEZ2 \- **Marcos** U3VAVW \- **Mareli**  FGJEJV \- **Marely** LTU3JQ, RUYFGM, DBY6Z4, AZU86R \- **María** PFMXND, 3LX4CZ \- **Marian** JUPMS4, JBSBZL, SPMU3V, P79ZDH \- **Mariana** TUBLX3 \- **Maricela** 23RYUG \- **Maricruz** T8VYDC \- **Mariela** 5EEBMP \- **Marina** LV3YJU, 6B348Q, WLCJGV \- **Mario** 6G2Y54 \- **Marisol** 7WZ6CU, CF4UBR **\- Marlen**  UPVKFL **\- Marlene** SSMW9C \- **Marlon** Y6GLBD \- **Martha** HXR9QK \- **Mary** Z2PFT2, 54CXKN, PZBGYV \- **Martín** ​TKWWTU, 7M3MNC \- **Mauricio** 24NPWG \- **Mauro** BHKWUA \- **Maximiliano** TKJ7GY \- **Máximo** BHEFGR \- **Maya** QJV2T6 \- **Mayra** 2KBVYQ \- **Mayte** WESCS2 \- **Megan** 7UGZTJ \- **Melani**  W2CA3T, JWZJ9R, CM8RT8 \- **Melanie** EEDHP3 \- **Melisa**  3UA93V **Meredith**  5NKZKL, PVGZW9, 95Y7HN \- **Melissa**  MCNAW6 \- **Metzi** VZCC45, LVD3EW \- **Metzli**  DSN67E \- **Mia** FED72D \- **Michell** RPX2XG \- **Michelle** KXXUEB \- **Midori** XQWQS7, 4G7JK7, 92B2W3, 77S9EC \- **Miguel** 7WX85K \- **Milay** 296PCT \- **Milton** UZK9Z4 \- **Miranda** 9BLSUT \- **Miriam** QY3VQ9 \- **Miroslava** E7MD3K \- **Mirna** 8HY6EJ \- **Misael** 4TG2S7, QGLTRC \- **Mónica**  MAT54P, KDTKR8 \- **Monserrat**  UFELAH \-  \- **Monserrath** F9TZFU \- **Montserrat** 57EYLG \- **Monzerrat** |
 | **N** |
 | 4CYKPC \- **Naara**  3BAUAL \-  **Nadia** Y4SECU \- **Nahomi** LKNHSS \- **Naim** 7RSZST \- **Nancy** KNK7Y4, RZ6XRU, HC2CCM- **Naomi** WRVRM4 \- **Narumi** USCSEG \- **Nasya**  QV68T9 \- **Natalya** (pls si alguien se llama igual pongan su código) VMTVK8 \- **Nataly** FHTEF8, 6FTMDZ \- **Natalia** KN6UYX \- **Natalie** SSMW9C, UGVEHD **\- Natanael** YT6GMJ **\- Nathalia** AC6R6Z, A6KFLN **\- Nayeli FZ33SX \- Nayelly** KCVYLX\- **Nallely** QCDXFG **\- Nayely** FX9WHN \- **Nayla** G5M54T, L92K5P \- **Nelly** UUNN5X **\- Nestor**  NEARSC \- **Neydan** NBRR47 \- **Neylan** V6ZKQ8 \- Nickthel  SHYLDR \- **Nicolas** R4GH96 \- **Nicole** H6F4BA **\- Nicoletta** RRB4ZF \- **Niels**
 U9FRDX \- **Nidia** R7ZS2S \- **Noé** MTUVQH \- **Noel** , NVA94H \- **Noemy** 8NZHFL **\- Noemí** AWTK5Y \- **Nora** JQHGUQ \- **Norma** 8MTVNS \- **Nydya 5WE598 \-  Nailen** |
@@ -1886,9 +1902,9 @@ U9FRDX \- **Nidia** R7ZS2S \- **Noé** MTUVQH \- **Noel** , NVA94H \- **Noemy** 
 4QRXH7 \- **Rosendo** YM9HJ3 \- **Rosaura** BXQMZX \- **Rigoberto**  |
 | **S** |
 | L5GPBK \- **Safir** Q2432U \- **Said** PYADLG \- **Salvador** P7PAUD, K7KBUF, AAABHU, BASB5W, 7Y4N48 \- **Samantha**  634MZ6 \- **Samanta** YNPKGP, XSU4PF \- **Sandra**  Z6NQMM, GLWNDS, 6DT6SY, TVGL8J \- **Santiago**  7NSF65 \- **Sara** KNFKMV \- **Sarahi** 2UZB9F \- Sarai PMXRXP, 9RDDKY \- **Saul** 93H9J9 \- **Sayid**
-SKBZDL \- **Sayra** XTEKTV \- **Scarlett** CC2JVA, VMXG5A, FDSTL4 \- **Sebastián** SAKNLC \- **Selene** MAVVEW, Z2PFT2, V2XP99, Q25JJU, XPQ7SN, 9RDDKY \- **Sergio 9RDDKY** 8RYZLX \- **Shania**  P8AEN8, F5TN2H,  W4MVK9 \- **Sharon**  BYF2UV \- **Sheccid** WGV9N9 **\-** **Sacbe** R6YX47 \- **Sheyla**  WMWPYR **\- Seth** 4HU2PV \- **Silvia** 9ZHNXC, MTXZ58 \- **Sofía** EF38ST \- **Spencer** 9MVBUH \- **Stephanie** LGB2ZV, CF4UBR \- **Stefany** 27YHVB \- **Sunmy** X3DZYF \- **Suzanne** |
+SKBZDL \- **Sayra** XTEKTV \- **Scarlett** CC2JVA, VMXG5A, FDSTL4 \- **Sebastián** SAKNLC \- **Selene** MAVVEW, Z2PFT2, V2XP99, Q25JJU, XPQ7SN, 9RDDKY \- **Sergio**  8RYZLX \- **Shania**  P8AEN8, F5TN2H, W4MVK9 \- **Sharon**  BYF2UV \- **Sheccid** WGV9N9 **\-** **Sacbe** R6YX47 \- **Sheyla**  WMWPYR **\- Seth** 4HU2PV \- **Silvia** 9ZHNXC, MTXZ58 \- **Sofía** EF38ST \- **Spencer** 9MVBUH \- **Stephanie** LGB2ZV, CF4UBR \- **Stefany** 27YHVB \- **Sunmy** X3DZYF \- **Suzanne** |
 | **T** |
-| JVURUC **\- Tadeo** XR5KLQ, EL5ESZ , DYGJCP \- **Tania** 6Z52ZA **\- Tanya** S7H7BF \- **Tomás**  |
+| JVURUC **\- Tadeo** XR5KLQ, EL5ESZ, DYGJCP \- **Tania** 6Z52ZA **\- Tanya** S7H7BF \- **Tomás**  |
 | **U** |
 | NYSCU3 \- **Ulises** VFDZLL, W3AQ9D, 3VYPYG \- **Uriel**  QUQ7A4 \- **Usiel** JSDWQM \- **Ursula** XM2G45 \- **Uziel** |
 | **V** |
@@ -1956,7 +1972,7 @@ JHCABD  \-  Aragón
 RDFGD3 \- Araujo
 9VVQ6V \- Arauz
 TE4967, JCDSEA \- Arellano
-LZ7ETX,- G4K6JE- Arias
+LZ7ETX, G4K6JE- Arias
 
 JQQYTZ- Arjona
 T2MUUG \- Araiza
@@ -2087,7 +2103,7 @@ X3TE7F \- Cervantes
 TVPG8X \- Chantes
 DQ5KTT \- Chacón
 TUBLX3 \- Chaparro
-B4P9YP , VUGKWY \-  Chavez
+B4P9YP, VUGKWY \-  Chavez
 MHLNQF, PH2SKG  \-  Chávez
 HU9HCY \- Chaveste
 WVHDYS  \-  Cholula
@@ -2105,14 +2121,14 @@ MVNWXC \- Colorado
 9TSJ9S \- Colin
 3D6VW4  \-  Cordero
 B9ELGM \- Correa
-CCRE6J,- YLDZQJ \- Corona
+CCRE6J, YLDZQJ \- Corona
 V2AU6W \- Coronado
  FYZLQT, ZAZBK8, NLX7FH  \-  Cortes
 XT2GKJ  \-  Cortés
 QWGP83 \- Cortez
 3BP4QB \- Covarrubias
 W3ZPUK \- Contreras
-VBDF4E, E7METL, T2UL6E, 7M3MNC, VBDF4E, FKWYFdZ, 7TCTV3 \- Cruz
+VBDF4E, E7METL, T2UL6E, 7M3MNC, VBDF4E, FKWYFZ, 7TCTV3 \- Cruz
 BJLWBE  \-  Cuéllar
 MGHG7B \- Cuenca
 2PGVHU \- Cuevas
@@ -2197,7 +2213,7 @@ JDHWGM \- Geronimo
 7Y9LVV \- Galindo
 RPX2XG, JJ3E4V \- Galicia
 N7RKPL, 9X7TGT, V8SF6Z \- Galván
-EQBXZA,. \- Galvez
+EQBXZA, \- Galvez
 X3DZYF  \-  Gallardo
 TEQN9R  \-  Gallegos
 LJWZXM  \-  Gallegos
@@ -2231,7 +2247,7 @@ SSGL8J  \-  Guerra
 4QSM4X, 3WLQSH, RPB6QW, W2CA3T  \-  Guerrero
 MZ3SCJ \- Guevara
 XZBWUT  \-  Guillen
-SQP3HF, 6S9FH3, JAJAFK, 2B9BEB, 38V3T6,  6S9FH3, CY5CX8 \-  Gutiérrez
+SQP3HF, 6S9FH3, JAJAFK, 2B9BEB, 38V3T6, 6S9FH3, CY5CX8 \-  Gutiérrez
 NQK8TW, 8CYDV9 \- Guillermo
 WCB38 \- Guijosa
 9ZHNXC \- Guzmán6
@@ -2240,7 +2256,7 @@ WESCS2 \- Guajardo
 MKMR38 \- Guzmán
 **H**
 RKUDH3, 6QTNCX, Z42WRW, 3LX4CZ,  B63GTY, 9XJE2P-  Hernandez
-FDSTL4, H6U52K, ZUACTS , BXAMZP, LH2NV7, AZU86R \-  Hernández
+FDSTL4, H6U52K, ZUACTS, BXAMZP, LH2NV7, AZU86R \-  Hernández
 36562B, TNHMSN, 2AVJJ6, HR5TVK, LGS4DX \- Herrera
 XV6KAN \- Heredia
 3VQ66U \- Hubert
@@ -3541,8 +3557,6 @@ ajaja yo estaba guardando este secreto la verdad, pero me caen bien comunidad, y
 Ese de arriba del liguesillo está perro, jajajaja. Dice el wey que si quieren hasta con sus amantes. Ei. Cada quien.
 
 Hola, la fotos de este documento ya no las puedes usar, jajja literalmente no te deja, te marca que tienes que tomarlas tu lol
-
-fAlguien borró las otras pestañas y no las puedo restaurar, pueden volver a poner sus IG si quieren – Etmis:
 
 > *Listado de cuentas de Instagram omitido por privacidad. Consúltalo en el Google Doc.*
 

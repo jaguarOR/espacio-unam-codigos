@@ -16,8 +16,8 @@ Generado automáticamente por `scripts/sync_doc.py`. **No edites estos archivos 
 | [Facultades de CU](facultades-de-cu.md) | 740 |
 | [Escuelas nacionales y otras entidades](escuelas-nacionales-y-otras-entidades.md) | 34 |
 | [Instituto de Investigaciones en Ecosistemas y Sustentabilidad (Morelia](instituto-de-investigaciones-en-ecosistemas-y-sustentabilidad-morelia.md) | 3 |
-| [Tocayo](tocayo.md) | 1085 |
-| [Casi familia](casi-familia.md) | 1034 |
+| [Tocayo](tocayo.md) | 1084 |
+| [Casi familia](casi-familia.md) | 1035 |
 | [Pastel compartido](pastel-compartido.md) | 725 |
 | [Casi gemelos](casi-gemelos.md) | 555 |
 | [Cazadora de mitos](cazadora-de-mitos.md) | 15 |

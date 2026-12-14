@@ -238,10 +238,11 @@
 | `QWGP83` | Cortez | doc |
 | `3BP4QB` | Covarrubias | doc |
 | `W3ZPUK` | Contreras | doc |
-| `VBDF4E` | FKWYFdZ | doc |
-| `E7METL` | FKWYFdZ | doc |
-| `T2UL6E` | FKWYFdZ | doc |
-| `7M3MNC` | FKWYFdZ | doc |
+| `VBDF4E` | Cruz | doc |
+| `E7METL` | Cruz | doc |
+| `T2UL6E` | Cruz | doc |
+| `7M3MNC` | Cruz | doc |
+| `FKWYFZ` | Cruz | doc |
 | `7TCTV3` | Cruz | doc |
 | `BJLWBE` | Cuéllar | doc |
 | `MGHG7B` | Cuenca | doc |

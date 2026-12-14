@@ -963,7 +963,6 @@
 | `Q25JJU` | Sergio | doc |
 | `XPQ7SN` | Sergio | doc |
 | `9RDDKY` | Sergio | doc |
-| `9RDDKY` | Shania | doc |
 | `8RYZLX` | Shania | doc |
 | `P8AEN8` | Sharon | doc |
 | `F5TN2H` | Sharon | doc |
