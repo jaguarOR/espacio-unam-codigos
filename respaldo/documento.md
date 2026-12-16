@@ -1042,6 +1042,8 @@ Fortaleza, Orgullo, Superación, Identidad y Lealtad. Para quienes llevan años 
 
 **D0BL3TURN0**
 
+Para quienes estudian y trabajan al mismo tiempo: sacan adelante la carrera y la chamba. Se obtiene al reconocerte así en tu Pasaporte; es voluntario. Idea de Alejandro, Adelaida, José Eduardo y 4 personas más.
+
 **W4K3UPN30**
 
 Tomaste la pastilla correcta: saliste de la Matrix y entraste a Espacio. Idea de Diego. Solo se gana con su código secreto.
@@ -1238,7 +1240,7 @@ Las medallas de carreras con menos de 500 personas en Espacio ahora brillan con 
 
 **Ingeniería Eléctrica y Electrónica:** GTTYS2**,** F783Q6, LKAE3D, 4THUMF, 8ZEKK9,
 
-**Ingeniería en Computación:** NQYJ5W, V8VEEB, DUQTLH, VQ8HT4, GK234W, C77D4V, PKJWXH, 62MWGU, RXMWFZ, LTVR5B, U4S826, FS9FAU 8J76TG,
+**Ingeniería en Computación:** NQYJ5W, V8VEEB, DUQTLH, VQ8HT4, GK234W, C77D4V, PKJWXH, 62MWGU, RXMWFZ, LTVR5B, U4S826, FS9FAU,  8J76TG,
 
 **Ingeniería Industrial:** Z6NQMM, NSZWUK, JF5XLG,
 
@@ -1262,7 +1264,7 @@ Las medallas de carreras con menos de 500 personas en Espacio ahora brillan con 
 
 **Ingeniería en Computación:** NQYJ5W
 
-**Ingeniería en Energías Renovables: UDXDSE**, Q6PZ9U, RJ863T
+**Ingeniería en Energías Renovables:** UDXDSE, Q6PZ9U, RJ863T
 
 **Matemáticas para el Desarrollo:** UU7ANV
 
@@ -1378,7 +1380,7 @@ Las medallas de carreras con menos de 500 personas en Espacio ahora brillan con 
 
 **Economía:**  PTHAMJ, LXYBNV
 
-**Relaciones Internacionales:** ZEWEKJ, JPLRZG, XV6KAN, EFJWGK, VD522A, AJ8KGJ 5T9VMQ
+**Relaciones Internacionales:** ZEWEKJ, JPLRZG, XV6KAN, EFJWGK, VD522A, AJ8KGJ, 5T9VMQ
 
 **Relaciones Internacionales SUAYED:**  NKNAFP**,** BASB5W, VD522A
 
@@ -1398,7 +1400,7 @@ Las medallas de carreras con menos de 500 personas en Espacio ahora brillan con 
 
 **Enseñanza de Portugues:** ELIMINADO (POR AHORA)
 
-**Enseñanza de ingles:** , 3FWPDJ, GM2S6V, LGRZ65, ZY7TSL
+**Enseñanza de ingles:** , 3FWPDJ, GM2S6V, LGRZ65, ZY7TSL, 54HUP2
 
 **Filosofía:** NZQBK9
 
@@ -1901,7 +1903,7 @@ U9FRDX \- **Nidia** R7ZS2S \- **Noé** MTUVQH \- **Noel** , NVA94H \- **Noemy** 
 | SZEXJ3 \- **Rachel**  YEGKL2, 5D62KA \- **Rafael** V569QT **\- Raman** RVY6UF \- **Ramiro** 99MYX7 \- **Raquel** PGQ43A \- **Raúl**  Q978AJ, WRVUAF \- **Rebeca** 6TBAMV \- **Regina**  Z5KZQ5, XEJ383 \- **Renata** Z3YUPB**\- René** D5GYZY \- **Ricardo** GAVUGY \- **Roberto** ALKPT3, MFCF6H \- **Rocio** T5ARSK \- **Rodolfo** EUF8A3, HGGMCD, GNPVXS \- **Rodrigo** EQAW8X \- **Rolando** XYRRTS \- **Romina** HUUGQ5 \- **Rommel** WLWZ6P, 3UNCXG \- **Rosa** ADBZNZ \- **Rosalba**
 4QRXH7 \- **Rosendo** YM9HJ3 \- **Rosaura** BXQMZX \- **Rigoberto**  |
 | **S** |
-| L5GPBK \- **Safir** Q2432U \- **Said** PYADLG \- **Salvador** P7PAUD, K7KBUF, AAABHU, BASB5W, 7Y4N48 \- **Samantha**  634MZ6 \- **Samanta** YNPKGP, XSU4PF \- **Sandra**  Z6NQMM, GLWNDS, 6DT6SY, TVGL8J \- **Santiago**  7NSF65 \- **Sara** KNFKMV \- **Sarahi** 2UZB9F \- Sarai PMXRXP, 9RDDKY \- **Saul** 93H9J9 \- **Sayid**
+| L5GPBK \- **Safir** Q2432U \- **Said** 54HUP2 \- **Salma** PYADLG \- **Salvador** P7PAUD, K7KBUF, AAABHU, BASB5W, 7Y4N48 \- **Samantha**  634MZ6 \- **Samanta** YNPKGP, XSU4PF \- **Sandra**  Z6NQMM, GLWNDS, 6DT6SY, TVGL8J \- **Santiago**  7NSF65 \- **Sara** KNFKMV \- **Sarahi** 2UZB9F \- Sarai PMXRXP, 9RDDKY \- **Saul** 93H9J9 \- **Sayid**
 SKBZDL \- **Sayra** XTEKTV \- **Scarlett** CC2JVA, VMXG5A, FDSTL4 \- **Sebastián** SAKNLC \- **Selene** MAVVEW, Z2PFT2, V2XP99, Q25JJU, XPQ7SN, 9RDDKY \- **Sergio**  8RYZLX \- **Shania**  P8AEN8, F5TN2H, W4MVK9 \- **Sharon**  BYF2UV \- **Sheccid** WGV9N9 **\-** **Sacbe** R6YX47 \- **Sheyla**  WMWPYR **\- Seth** 4HU2PV \- **Silvia** 9ZHNXC, MTXZ58 \- **Sofía** EF38ST \- **Spencer** 9MVBUH \- **Stephanie** LGB2ZV, CF4UBR \- **Stefany** 27YHVB \- **Sunmy** X3DZYF \- **Suzanne** |
 | **T** |
 | JVURUC **\- Tadeo** XR5KLQ, EL5ESZ, DYGJCP \- **Tania** 6Z52ZA **\- Tanya** S7H7BF \- **Tomás**  |
@@ -2559,6 +2561,7 @@ NZEU6J  \-  Saldaña
 NKNAFP \- Saldivar
 GC6HKG  \-  Salgado
 BKY7PY \- Salmerón
+54HUP2 \- Salomón
 YK4BPW \- Samano
 BE5FU9 \- Sanabria
 JUBN3N, R4GH96, ETW2ZZ, FL5998, SQMUC6, HDYHEQ, DBY6Z4, SEQ3QG, U54DJC \-  Sánchez
@@ -2906,7 +2909,7 @@ SSD55C \- Zunun
 ***15 Y56JTV***
 ***16 8GHZQ5, TQFRKA***
 ***17 CF4UBR, VF68YX***
-***18***
+***18 KQY8W6***
 ***19 DJ56BX, RKUDH3***
 ***20 PC8XCL***
 ***21 BP8YXK***
