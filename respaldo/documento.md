@@ -11,7 +11,7 @@
 
 [**http\://docs.google.com/spreadsheets/d/1SvWsZoNucry4\_kdDRg472s3KdWpfSO0qfrXBOsQd2rA/edit?usp=sharing**](https://docs.google.com/spreadsheets/d/1SvWsZoNucry4_kdDRg472s3KdWpfSO0qfrXBOsQd2rA/edit?usp=sharing)
 
-**Se creó un repositorio en github y una pagina web  para buscar de forma más sencilla los códigos**
+**Se creó un repositorio en github y una página web  para buscar de forma más sencilla los códigos**
 
 [**https\://jaguaror.github.io/espacioLKAE3D-unam-codigos/**](https://jaguaror.github.io/espacio-unam-codigos/)
 
@@ -1104,6 +1104,8 @@ En los años noventa la UNAM diseñó y construyó sus propios satélites, los U
 
 Para quienes entran a Espacio aunque sea un minuto, solo para no perder la racha. Medalla meme. Idea de Abel. Solo se gana con su código secreto.
 
+El día de las carreras de botargas (29 de octubre de 2026): la de la Facultad de Ingeniería, donde el dinosaurio siempre se cae, y la del CCH Oriente. Se gana entrando a Espacio ese día o con el código que guarda la comunidad. Idea de Emiliano, José Antonio, Yessica, Denis, Kevin y Alexander.
+
 ¿Alguien tiene el código de la “startup"?
 
 **No deberías estar estudiando:** Quedarse una hora con la página de Espacio UNAM abierta Pd:si la pestaña se queda quieta más de 15 minutos sin moverte, el tiempo de reinicia.
@@ -1240,7 +1242,7 @@ Las medallas de carreras con menos de 500 personas en Espacio ahora brillan con 
 
 **Ingeniería Eléctrica y Electrónica:** GTTYS2**,** F783Q6, LKAE3D, 4THUMF, 8ZEKK9,
 
-**Ingeniería en Computación:** NQYJ5W, V8VEEB, DUQTLH, VQ8HT4, GK234W, C77D4V, PKJWXH, 62MWGU, RXMWFZ, LTVR5B, U4S826, FS9FAU,  8J76TG,
+**Ingeniería en Computación:** NQYJ5W, V8VEEB, DUQTLH, VQ8HT4, GK234W, C77D4V, PKJWXH, 62MWGU, RXMWFZ, LTVR5B, U4S826, FS9FAU, 8J76TG,
 
 **Ingeniería Industrial:** Z6NQMM, NSZWUK, JF5XLG,
 
@@ -1660,7 +1662,7 @@ Ingeniería Química Metalúrgica: **XZ5H3V**, **6JGSCT**, **QUQKEZ**, **59BL4M,
 
 Química: **C2E6DR**, **B9ELGM, 3LX4CZ, QQPBAM, HE4X2K, DUZ6ZW**
 
-Química de Alimentos: **KLVKPA, G7J6WU**,  **U6P443**, **7ZSVSC,** **WQPRJZ**, **WUJYVC, XP7XAD, 4R4MNQ**
+Química de Alimentos: **KLVKPA, G7J6WU**,  **U6P443**, **7ZSVSC,** **WQPRJZ**, **WUJYVC, XP7XAD, 4R4MNQ, T3DXJF,**
 
 Química e Ingeniería en Materiales: **AWFUWK, QE4UEL,**
 
