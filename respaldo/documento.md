@@ -2340,7 +2340,7 @@ JV7YAU \- Magadan
 XCWUT3- Magaña
 V2XP99 \- Magos
 QV8YWM, RWSHM3, R79SQG \- Maldonado
-E5YKZ7-Mandujano
+E5YKZ7 \- Mandujano
 AFJHRE  \-  Manriquez
 BQMXZT, 6BX7JC  \-  Manzo
 D6U4AX- Manzanares
@@ -2364,7 +2364,7 @@ WZ6CAL, 985XKC \- Mejía
 M2UHSN \- Melgarejo
 Z23AAN \- Menchaca
 J7QZJW \- Mendez
-R4GH96, ZYKAWY, UJ6HJA, XP4SYA,79NL4H- Mendoza
+R4GH96, ZYKAWY, UJ6HJA, XP4SYA, 79NL4H \- Mendoza
 FDRDFV, YTGL83 \- Méndez
 WMWPYR \- Mendoza
 CSSVLE \- Mendiola
