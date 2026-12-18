@@ -1268,7 +1268,7 @@ Las medallas de carreras con menos de 500 personas en Espacio ahora brillan con 
 
 **Ingeniería en Computación:** NQYJ5W
 
-**Ingeniería en Energías Renovables:** UDXDSE, Q6PZ9U, RJ863T
+**Ingeniería en Energíhas Renovables:** UDXDSE, Q6PZ9U, RJ863T
 
 **Matemáticas para el Desarrollo:** UU7ANV
 
