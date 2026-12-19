@@ -66,9 +66,9 @@
 | `UKWMB6` | Ingeniería Aeroespacial | doc |
 | `KLLK4N` | Ingeniería Aeroespacial | doc |
 | `NQYJ5W` | Ingeniería en Computación | doc |
-| `UDXDSE` | Ingeniería en Energíhas Renovables | doc |
-| `Q6PZ9U` | Ingeniería en Energíhas Renovables | doc |
-| `RJ863T` | Ingeniería en Energíhas Renovables | doc |
+| `UDXDSE` | Ingeniería en Energías Renovables | doc |
+| `Q6PZ9U` | Ingeniería en Energías Renovables | doc |
+| `RJ863T` | Ingeniería en Energías Renovables | doc |
 | `UU7ANV` | Matemáticas para el Desarrollo | doc |
 | `ATQRXX` | Tecnología | doc |
 | `UAMFRN` | Tecnología | doc |
