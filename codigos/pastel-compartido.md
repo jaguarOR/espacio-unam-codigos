@@ -472,6 +472,7 @@
 | `AVJUJF` | NOVIEMBRE | doc |
 | `RVUWJH` | NOVIEMBRE | doc |
 | `WP4ZKF` | NOVIEMBRE | doc |
+| `PT7GP4` | NOVIEMBRE | doc |
 | `RGUKR3` | DICIEMBRE | doc |
 | `UU6VPQ` | DICIEMBRE | doc |
 | `XJWH5V` | DICIEMBRE | doc |
@@ -683,6 +684,7 @@
 | `6EJ8H5` | Morelos | doc |
 | `K334YB` | Nayarit | doc |
 | `SCFY3G` | Nuevo León | doc |
+| `PT7GP4` | Nuevo León | doc |
 | `UQQGXT` | Oaxaca | doc |
 | `5VFXAG` | Oaxaca | doc |
 | `A3WLU9` | Oaxaca | doc |
