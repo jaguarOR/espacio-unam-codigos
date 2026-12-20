@@ -684,7 +684,6 @@
 | `6EJ8H5` | Morelos | doc |
 | `K334YB` | Nayarit | doc |
 | `SCFY3G` | Nuevo León | doc |
-| `PT7GP4` | Nuevo León | doc |
 | `UQQGXT` | Oaxaca | doc |
 | `5VFXAG` | Oaxaca | doc |
 | `A3WLU9` | Oaxaca | doc |
@@ -724,6 +723,7 @@
 | `UBQJR5` | Yucatán | doc |
 | `KWRTRY` | Zacatecas | doc |
 | `X2SV2Y` | Zacatecas | doc |
+| `PT7GP4` | Zacatecas | doc |
 | `FHG5GS` | — | doc |
 | `8TQ47J` | — | doc |
 | `7TCTV3` | — | doc |

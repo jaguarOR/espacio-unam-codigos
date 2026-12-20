@@ -2739,7 +2739,7 @@ SSD55C \- Zunun
 | **Michoacán:** 7GJ83S, PW5KSH |
 | **Morelos:** DGSDUJ, 6EJ8H5,  |
 | **Nayarit:** K334YB |
-| **Nuevo León:** SCFY3G, PT7GP4,  |
+| **Nuevo León:** SCFY3G,  |
 | **Oaxaca:** UQQGXT, 5VFXAG, A3WLU9, FNXSDN, X4WFYP |
 | **Puebla:** NKNAFP, TVPG8X, FYZLQT, 7Y9LVV, KVJNQD, 96DD2T, CDPCQC, MQGWQZ |
 | **Querétaro:** UU7ANV, FEZ8TL, UDXDSE, ER4UV5, MHAKDK |
@@ -2752,7 +2752,7 @@ SSD55C \- Zunun
 | **Tlaxcala:** 4G7JK7, P3ZRE5, 9KPM49 |
 | **Veracruz:** LM2U7L, DH3XJL, CZ32GG, N8UE5V, NTQFMQ, MTXZ58 |
 | **Yucatán:** UBQJR5 |
-| **Zacatecas:** KWRTRY, X2SV2Y  |
+| **Zacatecas:** KWRTRY, X2SV2Y, PT7GP4,  |
 
 ##
 
