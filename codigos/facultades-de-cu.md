@@ -624,6 +624,7 @@
 | `2AAE5B` | Informática | doc |
 | `CDPCQC` | Informática | doc |
 | `H3WUX3` | Informática | doc |
+| `PT7GP4` | Informática SUAYED a distancia | doc |
 | `KGTXD3` | Negocios Internacionales | doc |
 | `9RE3VP` | Negocios Internacionales | doc |
 | `ZBFQAD` | Negocios Internacionales | doc |

@@ -1745,6 +1745,8 @@ Contaduría: **DVW383**, **4TB6ZC**, **3C5MX2, N54J7V, ZMY6X9, ZG27YE,  HGGMCD, 
 
 Informática: **DVL3JC**, **2AAE5B,CDPCQC, H3WUX3**
 
+Informática SUAYED a distancia: **PT7GP4**
+
 Negocios Internacionales**: KGTXD3 , 9RE3VP, ZBFQAD**
 
 ### ***Facultad de Artes y Diseño*** {#facultad-de-artes-y-diseño}
