@@ -89,7 +89,8 @@
 | `SSD55C` | Ameyal | doc |
 | `BGY7UX` | Ameyala | doc |
 | `3EGY3N` | Ameyali | doc |
-| `LH2NV7` | Ameyalli Z5KZJJYZU8S9 - Amalinalli | doc |
+| `LH2NV7` | Ameyalli | doc |
+| `Z5K8S9` | Amalinalli | doc |
 | `F688S8` | Amairani | doc |
 | `ZJJYZU` | Amayrani | doc |
 | `WLW4WT` | Amir | doc |
