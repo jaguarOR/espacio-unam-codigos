@@ -1107,7 +1107,9 @@ El día de las carreras de botargas (29 de octubre de 2026): la de la Facultad d
 
 Serie «Mujeres que hicieron la UNAM»: Juana Manrique de Lara, pionera de las bibliotecas en México, formada en la primera Escuela Nacional de Bibliotecarios y Archiveros, que trabajó en la Biblioteca Nacional que hoy resguarda la UNAM y abrió camino a las bibliotecas públicas e infantiles. Idea de Ángel. Medalla secreta.
 
-P4CH3C0
+**P4CH3C0**
+
+Serie «Mujeres que hicieron la UNAM»: Cristina Pacheco, egresada de la Facultad de Filosofía y Letras, escritora y periodista que por décadas contó en «Aquí nos tocó vivir» las historias de la gente de la ciudad. Idea de Anette. Medalla secreta.
 
 ¿Alguien tiene el código de la “startup"?
 
