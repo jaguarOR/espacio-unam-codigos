@@ -1107,6 +1107,8 @@ El día de las carreras de botargas (29 de octubre de 2026): la de la Facultad d
 
 Serie «Mujeres que hicieron la UNAM»: Juana Manrique de Lara, pionera de las bibliotecas en México, formada en la primera Escuela Nacional de Bibliotecarios y Archiveros, que trabajó en la Biblioteca Nacional que hoy resguarda la UNAM y abrió camino a las bibliotecas públicas e infantiles. Idea de Ángel. Medalla secreta.
 
+P4CH3C0
+
 ¿Alguien tiene el código de la “startup"?
 
 **No deberías estar estudiando:** Quedarse una hora con la página de Espacio UNAM abierta Pd:si la pestaña se queda quieta más de 15 minutos sin moverte, el tiempo de reinicia.
