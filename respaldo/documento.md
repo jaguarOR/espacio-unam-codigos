@@ -365,7 +365,7 @@ En memoria de Mario Lenguas de Mileto, el perrito del CCH Naucalpan que acompañ
 **V4MP1RO**
 Para el vampiro de filos. Este código sólo despierta en Halloween. 🧛
 
-**TUTS1TUTS1**
+**TUTS1**
 Para «México, el siglo lleva tu nombre», la escultura de la Facultad de Arquitectura que la comunidad llama la Tutsi Pop. Idea de Sergio, Oswald, Axel Emmanuel y 7 personas más. Medalla secreta.
 
 **B1G0T3S**
@@ -900,7 +900,7 @@ Para Miztli, la supercomputadora de la UNAM, donde investigadoras e investigador
 **TUN4UN4M**
 Para las tunas de la UNAM, con sus capas, sus cintas y sus serenatas: una tradición que lleva décadas recorriendo facultades, como la Tuna de la Facultad de Ingeniería, con casi 60 años. Idea de Elías, Aurora y Ricardo Emmanuel. Medalla secreta.
 
-**JPUM4SCU**
+**PUM4SCU**
 Azul y oro en el emparrillado: para el equipo de fútbol americano Pumas CU, para quienes juegan o jugaron en él, para la porra que alienta desde la tribuna y para la afición que lo sigue apoyando cada temporada, también en el clásico contra el Politécnico. ¡Goya\! Idea de Zabdi Mendoza, Samantha Grande y Eric Cortés. Medalla secreta.
 
 **1GU1N1Z**
@@ -1111,7 +1111,13 @@ Serie «Mujeres que hicieron la UNAM»: Juana Manrique de Lara, pionera de las b
 
 Serie «Mujeres que hicieron la UNAM»: Cristina Pacheco, egresada de la Facultad de Filosofía y Letras, escritora y periodista que por décadas contó en «Aquí nos tocó vivir» las historias de la gente de la ciudad. Idea de Anette. Medalla secreta.
 
-3ntiend0
+**3NTIEND0**
+
+No entendiste absolutamente nada, pero asentiste con mucha seguridad. Idea de Kiana. Solo se gana con su código secreto.
+
+**C0MB4T3**
+
+Tesis, tesina, examen general, promedio… ¿y si fuera por combate? Para quienes ya pelearon con su último capítulo. Idea de Emiliano. Solo se gana con su código secreto.
 
 ¿Alguien tiene el código de la “startup"?
 
