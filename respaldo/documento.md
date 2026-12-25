@@ -1561,7 +1561,7 @@ Biología: **G4HDC9**, **VUMWSG, 4SPRWY, C77D29, 6G9NY5, ATAT6C,5H874P, 8HY6EJ, 
 
 Ciencias de la Tierra (YA NO ESTÁ EN CIENCIAS): **5C9MQ9, D6ZCHZ, 7GW9UE**
 
-Física: **XNFFUS**, **5WL3J2, , NYSCU3**, **3BQQCQ,367Y2Q, XBR3NR, PC8XCL,YMLC35**
+Física: **XNFFUS**, **5WL3J2, , NYSCU3**, **3BQQCQ,367Y2Q, XBR3NR, PC8XCL,YMLC35, 39MPBM**
 
 Física Biomédica: **4EVPB3** , **6JPQ4R, GC6HKG, RWSHM3, JDHWGM**
 
@@ -1927,7 +1927,7 @@ SKBZDL \- **Sayra** XTEKTV \- **Scarlett** CC2JVA, VMXG5A, FDSTL4 \- **Sebastiá
 | **U** |
 | NYSCU3 \- **Ulises** VFDZLL, W3AQ9D, 3VYPYG \- **Uriel**  QUQ7A4 \- **Usiel** JSDWQM \- **Ursula** XM2G45 \- **Uziel** |
 | **V** |
-| 4YXJX4, R5QWA8, HXNPTW, 2C99TJ, FENCHJ,  LH4ZR3 **\-Valeria**  FUEQZD **\- Valentina**  BGBH9J, XBR3NR \- **Vanessa** T2MUUG \- **Vanesa** GNTMN6 **\- Vannya** 9G29YH \- **Vania** W3YVLV \- **Velvet**  8PAUA9 \- **Vianey** ENEY5Z \- **Vicky** HY8Y6M, 7JQ9UG \- **Víctor** 5WQ587 \- **Victoria** XH4JFV \- **Vielka**  KLLK4N, LMHY3H \- **Viridiana** QDXBQ9 \- **Viviana** QLDMEH **\- Verónica** |
+| 4YXJX4, R5QWA8, HXNPTW, 2C99TJ, FENCHJ,  LH4ZR3 **\-Valeria**  FUEQZD **\- Valentina**  BGBH9J, XBR3NR \- **Vanessa** T2MUUG \- **Vanesa** GNTMN6 **\- Vannya** 9G29YH \- **Vania** W3YVLV \- **Velvet**  8PAUA9 \- **Vianey** ENEY5Z \- **Vicky** HY8Y6M, 7JQ9UG \- **Víctor** 5WQ587 \- **Victoria** XH4JFV \- **Vielka**  KLLK4N, LMHY3H \- **Viridiana** QDXBQ9 \- **Viviana** QLDMEH **\- Verónica 39MPBM \- Vladimir** |
 | **W** |
 | 6MURMS, M74RPM, RPJXBK, QW57KK \- **Wendy** XP4SYA \- **Williams** CJ4TXS \- **Winni** |
 | **X** |
@@ -2092,7 +2092,7 @@ JNFJKW, 89JNM3, VUGKWY, BAG289H, RZ6XRU, 7UPPRY \- Camacho
 MKKV83 \- Camarillo
 7STSNM- Canseco
 ERZJXP \- Camargo
-QVC32M, ADBZNZ, 48WMEU, LKAE3D  \-  Campos
+QVC32M, ADBZNZ, 48WMEU, LKAE3D, 39MPBM  \-  Campos
 XTEJ8P, LHPSC9 \- Campa
 4YXJX4  \-  Campuzano
 JD5K22 \- Cambrón
@@ -3109,7 +3109,7 @@ SSD55C \- Zunun
 ***8.-*** **2PNPJH**
 ***9 CJXGS2***
 ***10.- HC2CCM, RWSHM3,***
-***11\. BJXGSZ, 659JAD, SEQ3QG***
+***11\. BJXGSZ, 659JAD, SEQ3QG, 39MPBM***
 ***12***
 ***13 R2CPA3, XJ65S3***
 ***14 UJ4PZC, W9KP5H***
@@ -3608,6 +3608,7 @@ Hola, la fotos de este documento ya no las puedes usar, jajja literalmente no te
 **Porfi agregueme alguien de bachillerato a distancia, aún nadie :( 634MZ6   (29/10/2016)**
 
 **PORFAVOR AGREGAME BACHILLERATO A DISTANCIA  9ZULZT (aun no me agregan 28/10/26)**
+**39MPBM**
 
 **E7MD3K**
 
