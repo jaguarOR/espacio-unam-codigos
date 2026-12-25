@@ -1123,6 +1123,8 @@ Tesis, tesina, examen general, promedio… ¿y si fuera por combate? Para quiene
 
 Feliz Navidad a toda la comunidad universitaria\! Un abrazo para quien está en casa, para quien viaja y para quien hoy trabaja. Idea de Juan Pablo. Solo se gana con su código secreto.
 
+F0R0
+
 ¿Alguien tiene el código de la “startup"?
 
 **No deberías estar estudiando:** Quedarse una hora con la página de Espacio UNAM abierta Pd:si la pestaña se queda quieta más de 15 minutos sin moverte, el tiempo de reinicia.
