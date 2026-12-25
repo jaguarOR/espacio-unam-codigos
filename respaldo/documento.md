@@ -1119,6 +1119,10 @@ No entendiste absolutamente nada, pero asentiste con mucha seguridad. Idea de Ki
 
 Tesis, tesina, examen general, promedio… ¿y si fuera por combate? Para quienes ya pelearon con su último capítulo. Idea de Emiliano. Solo se gana con su código secreto.
 
+**H0H0H0**
+
+Feliz Navidad a toda la comunidad universitaria\! Un abrazo para quien está en casa, para quien viaja y para quien hoy trabaja. Idea de Juan Pablo. Solo se gana con su código secreto.
+
 ¿Alguien tiene el código de la “startup"?
 
 **No deberías estar estudiando:** Quedarse una hora con la página de Espacio UNAM abierta Pd:si la pestaña se queda quieta más de 15 minutos sin moverte, el tiempo de reinicia.
@@ -1134,7 +1138,7 @@ Tesis, tesina, examen general, promedio… ¿y si fuera por combate? Para quiene
 
 En total, son muchas medallas secretas mis estimados (al menos eso me dijo GoIA, además de que siguen actualizando la página). Atte. Diego Terán 🍻 Ahora son 200 JAJAJA no paran de agregar más. Una disculpa JAJAJA La UNAM dándose cuenta que no fue buena idea aceptar solicitudes (no van a parar) se acabarán las ideas en algún momento ntp (o se dan por vencidos, 1 de 2\) LAS MEDALLAS NO PARAN DE SPAWNEAR WTF JSJD consecuencias de dejarnos sugerirlas. Ya me cansé de agregar los códigos secretos, mañana amaneceremos con 100 JAJA. Buenas noches, mis estimados adictos a los lazos.
 
-De antemano gracias a las personitas, pero van saliendo nuevos pokémons)(😂) (Tqm personita que propuso este word)(No hay de que)  (Si así se organizan para proyectos finales 😪) (Es que está más chistoso buscar a 135 personas de diferentes carreras) (Organicen una mega peda)  (Cuándo, cuándo) yo pongo casa
+De antemano gracias a las personitas, pero van saliendo nuevos pokémons)(😂) (Tqm personita que propuso este word)(No hay de que)  (Si así se organizan para proyectos finales 😪) (Es que está más chistoso buscar a 135 personas de diferentes carreras) (Organicen una mega peda)  (Cuándo, cuándo) yo pongo casa ni
 
 ## **Pokemones que ya no existen, y/o cambiaron de nombre o aún no hay alumnos** {#pokemones-que-ya-no-existen,-y/o-cambiaron-de-nombre-o-aún-no-hay-alumnos}
 
@@ -1148,7 +1152,7 @@ De antemano gracias a las personitas, pero van saliendo nuevos pokémons)(😂) 
 
 Ciencias Agroforestales / ENES Morelia **N3APR4**
 
-Enseñanza de Aleman  como Lengua Extranjera / FES ACATLÁN : ELIMINADO (POR AHORA)
+Enseñanza de Aleman  como tú Lengua Extranjera / FES ACATLÁN : ELIMINADO (POR AHORA)
 
 Enseñanza de Francés como Lengua Extranjera / FES ACATLÁN: **TVPG8X**
 
@@ -2101,7 +2105,7 @@ QGZ72B  \-  Carbajal
 FKWYFZ, EE55CC, GAVUGY \- Cárdenas
 V3HNZA, Cardoso
 QBBH56 , GTMTH9 \-  Carmona
-T4LFVJ  \-  Carpio
+T4LFVJ, 82H488  \-  Carpio
 SZEXJ3  \-  Carrada
 E377RP  \-  Carreón
 WNMKU5, NWX4TN \- Carrillo
@@ -2361,7 +2365,7 @@ BQMXZT, 6BX7JC  \-  Manzo
 D6U4AX- Manzanares
 P37P7B \- Marcial
 WW7T4K, E44DJW  \-  Marín
-45KGQP, ETW2ZZ, BFAPC5, FSZLZC, SFS8D8, X67VWM, T8VYDC, 8C7QJ4, FDR434, 9MVBUH, 8PAUA9, 8N24Z3, UEB2RX, BELPYW, NWB7JG, JNSQA6 \- Martínez
+45KGQP, ETW2ZZ, BFAPC5, FSZLZC, SFS8D8, X67VWM, T8VYDC, 8C7QJ4, FDR434, 9MVBUH, 8PAUA9, 8N24Z3, UEB2RX, BELPYW, NWB7JG, JNSQA6- Martínez
 6GT2R8 \- Marrufo
 4XAJYP, GNPVXS, RLTSWT \- Marquez
 BSGVLY \- Maqueda
@@ -2916,7 +2920,7 @@ SSD55C \- Zunun
 ***4 2G5REG, XSLEPM***
 ***5***
 ***6 V569QT***
-***7***  **GVALGQ, GNPVXS**
+***7*** **GVALGQ , GNPVXS**
 ***8 KBH4QN,***
 ***9 9ZP2AZ, X4XZKY,  FWAU7T***
 ***10 JDHWGM***

@@ -185,6 +185,7 @@
 | `QBBH56` | Carmona | doc |
 | `GTMTH9` | Carmona | doc |
 | `T4LFVJ` | Carpio | doc |
+| `82H488` | Carpio | doc |
 | `SZEXJ3` | Carrada | doc |
 | `E377RP` | Carreón | doc |
 | `WNMKU5` | Carrillo | doc |
