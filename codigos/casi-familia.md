@@ -473,9 +473,7 @@
 | `GD53DM` | Jorge | doc |
 | `KME6SV` | José | doc |
 | `AQRPXV` | Jurado | doc |
-| `PKJWXH` | Karsten | doc |
 | `U4SC6Q` | Karyme | doc |
-| `FNEAB4` | Kevin | doc |
 | `CF4UBR` | Kendra | doc |
 | `AUB6XJ` | Kendra | doc |
 | `PYADLG` | Laguna | doc |

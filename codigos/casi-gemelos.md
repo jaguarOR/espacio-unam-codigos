@@ -33,6 +33,7 @@
 | `7VG5VW` | 16 | doc |
 | `PLJKG2` | 17 | doc |
 | `H6RRFW` | 18 | doc |
+| `JF5XLG` | 18 | doc |
 | `KN6UYX` | 19 | doc |
 | `7SVT9D` | 19 | doc |
 | `JV4M3U` | 19 | doc |

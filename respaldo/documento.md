@@ -1121,9 +1121,15 @@ Tesis, tesina, examen general, promedio… ¿y si fuera por combate? Para quiene
 
 **H0H0H0**
 
-Feliz Navidad a toda la comunidad universitaria\! Un abrazo para quien está en casa, para quien viaja y para quien hoy trabaja. Idea de Juan Pablo. Solo se gana con su código secreto.
+¡Feliz Navidad a toda la comunidad universitaria\! Un abrazo para quien está en casa, para quien viaja y para quien hoy trabaja. Idea de Juan Pablo. Solo se gana con su código secreto.
 
-F0R0
+**F0R0**
+
+«Coincido con lo que comenta mi compañera y me gustaría agregar…»: tu participación obligatoria, entregada a las 11:58 p. m. Idea de José Luis. Solo se gana con su código secreto.
+
+**C0MB1F3S**
+
+Para las combis que cada día llevan a miles de estudiantes de la FES Aragón a clase y de regreso a casa. Idea de Roberto y Arantza. Medalla secreta.
 
 ¿Alguien tiene el código de la “startup"?
 
@@ -2317,9 +2323,9 @@ GD53DM \- Jorge
 KME6SV \- José
 AQRPXV- Jurado
 **K**
-PKJWXH  \-  Karsten
+
 U4SC6Q  \-  Karyme
-FNEAB4 \- Kevin
+
 CF4UBR, AUB6XJ \- Kendra
 **L**
 PYADLG \- Laguna
@@ -2726,7 +2732,7 @@ SSD55C \- Zunun
 
 ## **DISCLAIMER:** Solo pongan el código en su mes, no pongan más datos por favor. Y separen igual con coma **(CASI GEMELOS SE ENCUENTRA EN OTRA SECCIÓN ).** {#disclaimer:-solo-pongan-el-código-en-su-mes,-no-pongan-más-datos-por-favor.-y-separen-igual-con-coma-(casi-gemelos-se-encuentra-en-otra-sección-).}
 
-| ENERO BFFU5Q, NKNAFP, G73Z9E, JV4M3U, 45KGQP, 4C7WHL, DW7V8V, LV3YJU, NYSCU3, 62MWGU, S785KG, ZAZBK8, MDTK49, VQW8C2, YA9M8A, ZCDEZZ, 9DT2GX, 6S9FH3,82M4TX, Z9V8YJ, E2N3KY, ZR8YJF, S5VEZU, VVG2NM, ESZSG5, 7SVT9D,5QQJBV, HPGXDE, DBY6Z4, Q2SZ3B BHJJJA, EGV5ZC, WGM2KG, P3ZRE5, 9JUAP7, BFFU5Q, URT7XH, 9R45UR, H6RRFW, URT7XH, B63GTY,H7GEQM, G73Z9E, 5D4C6P, WRVUAF, Z5K8S9, CF4UBR, KN6UYX, 56XQJ8, 7SVT9D, W57TBG, VVZKGP, ZTAQVJ, 8NZHFL, YY4XRF, 6QTNCX, MQGWQZ, U7GRLW, YFF678 2KHJCE   |
+| ENERO BFFU5Q, NKNAFP, G73Z9E, JV4M3U, 45KGQP, 4C7WHL, DW7V8V, LV3YJU, NYSCU3, 62MWGU, S785KG, ZAZBK8, MDTK49, VQW8C2, YA9M8A, ZCDEZZ, 9DT2GX, 6S9FH3,82M4TX, Z9V8YJ, E2N3KY, ZR8YJF, S5VEZU, VVG2NM, ESZSG5, 7SVT9D,5QQJBV, HPGXDE, DBY6Z4, Q2SZ3B, BHJJJA, EGV5ZC, WGM2KG, P3ZRE5, 9JUAP7, BFFU5Q, URT7XH, 9R45UR, H6RRFW, URT7XH, B63GTY,H7GEQM, G73Z9E, 5D4C6P, WRVUAF, Z5K8S9, CF4UBR, KN6UYX, 56XQJ8, 7SVT9D, W57TBG, VVZKGP, ZTAQVJ, 8NZHFL, YY4XRF, 6QTNCX, MQGWQZ, U7GRLW, YFF678 2KHJCE   |
 | ----- |
 | **FEBRERO** 6CRCR2, GTTYS2 , GFE3DQ, Z42WRW, H6YEY8, AQ3GS6,  CUBTQU, VLM6JA, E44DJW, BW6HC7, 8T9YUR, WUJYVC, W2CA3T, ER4UV5, PV9QBS, J4QES4**,** XP4SYA, T827MU, L92K5P, UM2YKB, GDEP4Z, 4JQBNS, 8AH8Y9, HE4X2K, SHYLDR, PWGZE8, J5HYY2, QXVWPA, 4HU2PV, ELUYC2, JAY662, BTHEFM, XP2KK8, AARUZQ, EMXTCA, ER4UV5, L55SRC, 6CRCR2, 8R5W24, CF4UBR, WWTRWU, XBR3NR, DYGJCP, 79NL4H, WUJNCD, FCPN4N |
 | **MARZO** T9L84A**,** K7HSZT,  YYSEV5,   NQQBE5, QK7GDH,M7ABXK, CBMN94, QE4UEL,  MXA4B9**,** BBVWWW, 54CXKN, 6UQTGW, V8NHYS, UWJK4T, KWAFZM, LJ5HRN, YBN3XW, BFAPC5, ZV7JT3, WZ6CAL, PYADLG, 8YFL8T,  BELPYW 3RX6LZ , KNK7Y4, VZ4TY9, BVX339, 2AVJJ6, 7Y9LVV, MAT54P, 2STNBU, 68QU64 PYADLG, 9MQNWS, DEPQX9, CM8RT8, PLDRZE, W9THGT, HAAYEY, JEYZRQ, 3UA93V, 2AVJJ6, MDW9W3, N7AA4Q, 9XJE2P  |
@@ -2803,7 +2809,7 @@ SSD55C \- Zunun
 ***15*** KME6SV
 ***16***    **7VG5VW**
 ***17***    PLJKG2
-***18***   **H6RRFW**
+***18***   **H6RRFW, JF5XLG**
 ***19***  **KN6UYX, 7SVT9D, JV4M3U**
 ***20***   **C24B7W**
 ***21 WXSRLT***

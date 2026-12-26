@@ -2,7 +2,7 @@
 
 Generado automáticamente por `scripts/sync_doc.py`. **No edites estos archivos a mano**: se sobrescriben en cada sincronización. Para aportar un código abre un [issue de aportación](../../../issues/new?template=aporte-codigo.yml).
 
-- Códigos del Google Doc: **5421**
+- Códigos del Google Doc: **5420**
 - Aportaciones vía GitHub: **22**
 
 | Sección | Códigos |
@@ -17,9 +17,9 @@ Generado automáticamente por `scripts/sync_doc.py`. **No edites estos archivos 
 | [Escuelas nacionales y otras entidades](escuelas-nacionales-y-otras-entidades.md) | 34 |
 | [Instituto de Investigaciones en Ecosistemas y Sustentabilidad (Morelia](instituto-de-investigaciones-en-ecosistemas-y-sustentabilidad-morelia.md) | 3 |
 | [Tocayo](tocayo.md) | 1087 |
-| [Casi familia](casi-familia.md) | 1039 |
+| [Casi familia](casi-familia.md) | 1037 |
 | [Pastel compartido](pastel-compartido.md) | 727 |
-| [Casi gemelos](casi-gemelos.md) | 558 |
+| [Casi gemelos](casi-gemelos.md) | 559 |
 | [Cazadora de mitos](cazadora-de-mitos.md) | 15 |
 | [Compa de banca](compa-de-banca.md) | 210 |
 | [Otros](otros.md) | 2 |
