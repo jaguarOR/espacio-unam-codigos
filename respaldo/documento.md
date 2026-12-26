@@ -3032,10 +3032,10 @@ SSD55C \- Zunun
 ***13 FNXSDN***
 ***14  FTJ9YB, TUBLX3, LJ3UDT***
 ***15***  **PA7FWF, NJSE4T**
-***16 EX43MU, CGWMAH***
+***16 EX43MU, CGWMAH, QYPDXV***
 ***17 PA5GMR***
 ***18*** **U6489M**
-***19 N67VWW***
+***19 N67VWW de***
 ***20***   **M8PN5M**
 ***21  6GKXF9, XSU4PF***
 ***22***   **DH3XJL**
