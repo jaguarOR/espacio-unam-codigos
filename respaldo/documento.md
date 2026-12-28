@@ -1131,6 +1131,10 @@ Tesis, tesina, examen general, promedio… ¿y si fuera por combate? Para quiene
 
 Para las combis que cada día llevan a miles de estudiantes de la FES Aragón a clase y de regreso a casa. Idea de Roberto y Arantza. Medalla secreta.
 
+**K4RN4L1T0**
+
+Para esa amistad que reprobó o se quedó un año más: hoy no te tocaba, pero ya te tocará. Idea de Óscar. Solo se gana con su código secreto.
+
 ¿Alguien tiene el código de la “startup"?
 
 **No deberías estar estudiando:** Quedarse una hora con la página de Espacio UNAM abierta Pd:si la pestaña se queda quieta más de 15 minutos sin moverte, el tiempo de reinicia.
@@ -1263,7 +1267,7 @@ Las medallas de carreras con menos de 500 personas en Espacio ahora brillan con 
 
 **Traducción:** XHGFPK, 7PDUXU, 4L2U5Q, EA87CQ
 
-**Etnomusicologia: V32CE5**
+**Etnomusicologia:** V32CE5
 
 **Ingeniería Eléctrica y Electrónica:** GTTYS2**,** F783Q6, LKAE3D, 4THUMF, 8ZEKK9,
 
@@ -2440,7 +2444,7 @@ P724Z3 \- Muciño
 Z5B27L \- Murga
 CBHD9N \- Murgo
 X5S4VQ \- Muñetón
-ATFDWRCJ4TXS \- Muñoz
+CJ4TXS \- Muñoz
 **N**
 NU9ED2, B39J96 \- Naranjo
 LTU3JQ, CF4UBR, 2A2W46, 7WZ6CU \-  Nava

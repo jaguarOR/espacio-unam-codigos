@@ -652,6 +652,7 @@
 | `Z5B27L` | Murga | doc |
 | `CBHD9N` | Murgo | doc |
 | `X5S4VQ` | Muñetón | doc |
+| `CJ4TXS` | Muñoz | doc |
 | `NU9ED2` | Naranjo | doc |
 | `B39J96` | Naranjo | doc |
 | `LTU3JQ` | Nava | doc |
