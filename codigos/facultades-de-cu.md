@@ -14,15 +14,14 @@
 | `7YEAR9` | Actuaría | doc |
 | `SAKNLC` | Actuaría | doc |
 | `2PCDYL` | Actuaría | doc |
-| `XF393W` | Actuaría | doc |
-| `DRA7FR` | Actuaría | doc |
-| `NLWHDB` | Actuaría | doc |
-| `MZ3SCJ` | Actuaría | doc |
-| `JA4E9T` | Actuaría | doc |
-| `CJXGS2` | Actuaría | doc |
-| `W3AQ9D` | Actuaría | doc |
-| `XJE3HZ` | Actuaría | doc |
-| `J7PAEG` | Actuaría | doc |
+| `DRA7FR` | X F393W | doc |
+| `NLWHDB` | X F393W | doc |
+| `MZ3SCJ` | X F393W | doc |
+| `JA4E9T` | X F393W | doc |
+| `CJXGS2` | X F393W | doc |
+| `W3AQ9D` | X F393W | doc |
+| `XJE3HZ` | X F393W | doc |
+| `J7PAEG` | X F393W | doc |
 | `G4HDC9` | Biología | doc |
 | `VUMWSG` | Biología | doc |
 | `4SPRWY` | Biología | doc |
