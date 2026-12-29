@@ -3112,6 +3112,7 @@ SSD55C \- Zunun
 ***26 MFCF6H***
 ***27 GHSX27,*** **P7PAUD**
 ***28 PYR8SK***
+***29 6YY472***
 ***30 XFX8U7***
 ***31 HUA7PR***
 **Noviembre**

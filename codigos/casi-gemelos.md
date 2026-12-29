@@ -462,6 +462,7 @@
 | `GHSX27` | 27 | doc |
 | `P7PAUD` | 27 | doc |
 | `PYR8SK` | 28 | doc |
+| `6YY472` | 29 | doc |
 | `XFX8U7` | 30 | doc |
 | `HUA7PR` | 31 | doc |
 | `Y2SM92` | 1 | doc |
