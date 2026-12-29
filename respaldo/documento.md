@@ -1135,6 +1135,10 @@ Para las combis que cada día llevan a miles de estudiantes de la FES Aragón a 
 
 Para esa amistad que reprobó o se quedó un año más: hoy no te tocaba, pero ya te tocará. Idea de Óscar. Solo se gana con su código secreto.
 
+**V4C4UN1F**
+
+«Una de vaca, más vestida de uniforme»: u·dv \+ v·du. Así nadie olvida la derivada de un producto. Idea de José Eduardo. Solo se gana con su código secreto.
+
 ¿Alguien tiene el código de la “startup"?
 
 **No deberías estar estudiando:** Quedarse una hora con la página de Espacio UNAM abierta Pd:si la pestaña se queda quieta más de 15 minutos sin moverte, el tiempo de reinicia.
@@ -1405,7 +1409,7 @@ Las medallas de carreras con menos de 500 personas en Espacio ahora brillan con 
 
 **Comunicación:** 6CRCR2**,** Q2SZ3B, KBXVYT, UCHESZ, KMHUFX, BTV8F2, X8HHE5, DAYASH, N7AA4Q
 
-**Derecho: N9UZZA,** ACZ97F, 6PHCHQ, 7Z9MNW, ZZ6AE3, APSHVP, XEJ383, Q8294S, METDCV, CY5CX8, E92887, XHYP6B, 62CSXD, VVQGNR
+**Derecho:** N9UZZA**,** ACZ97F, 6PHCHQ, 7Z9MNW, ZZ6AE3, APSHVP, XEJ383, Q8294S, METDCV, CY5CX8, E92887, XHYP6B, 62CSXD, VVQGNR
 
 **Derecho sua:** MP7Y6M, 6S9FH3
 
@@ -1479,47 +1483,47 @@ Las medallas de carreras con menos de 500 personas en Espacio ahora brillan con 
 
 ### ***FES Cuautitlán*** {#fes-cuautitlán}
 
-Administración: F3QGK2, **P8YXK, RZQRJ4, BDJ43Q, 4DB2PC, G4G9C6**
+**Administración**: F3QGK2, P8YXK, RZQRJ4, BDJ43Q, 4DB2PC, G4G9C6
 
-Conta **C24B7W, 9KKRES**
+**Conta**: C24B7W, 9KKRES
 
-Artes Visuales: **W3FLD6**
+**Artes Visuales:** W3FLD6
 
-Ingeniería en Telecom, Sistemas y Electrónica: **NZV72B, W2CA3T, GTYWRN, DL95TY, M7PS49, M8PN5M, 9QDPTW**
+**Ingeniería en Telecom, Sistemas y Electrónica:** NZV72B, W2CA3T, GTYWRN, DL95TY, M7PS49, M8PN5M, 9QDPTW
 
-Ingeniería Industrial: **K4RNJH**
+**Ingeniería Industrial**: K4RNJH
 
-Diseño y Visual: **VPRKQA**, **3W5HLK, AV5UAQ, 6HAJFC 3EMQCQ**
+**Diseño y Visual:** VPRKQA, 3W5HLK, AV5UAQ, 6HAJFC 3EMQCQ
 
-d**iseño** y visual suayed: **VPRKQA, 99MYX7, LHDWAY, VPRKQA, CC2JVA, KBCGJE, V6ZKQ8, 4TYNFK, VK7DPU, Y3RF6Y**
+**diseño y visual suayed**: VPRKQA, 99MYX7, LHDWAY, VPRKQA, CC2JVA, KBCGJE, V6ZKQ8, 4TYNFK, VK7DPU, Y3RF6Y
 
-Ingeniería Mecánica Eléctrica: **CBU3CE**, **A33PGG**, **TSG2P2, YY2YU6**
+**Ingeniería Mecánica Eléctrica:** CBU3CE, A33PGG, TSG2P2, YY2YU6
 
-Medicina Veterinaria y Zootecnia: **DJPT7S**, **45KGQP,** **4NHT3T, BNMEKR**,**Z42WRW**, **LWBNBB, 33DBC2, YU9SKV, PL4PL2, LBK24D, HC2CCM, 4NGH85, XK7YH5**
+**Medicina Veterinaria y Zootecnia:** DJPT7S, 45KGQP, 4NHT3T, BNMEKR,Z42WRW, LWBNBB, 33DBC2, YU9SKV, PL4PL2, LBK24D, HC2CCM, 4NGH85, XK7YH5
 
-Química: **YA8C2Q, V4LUEE,  B9ELGM, F3WH5B**
+**Química**: YA8C2Q, V4LUEE,  B9ELGM, F3WH5B
 
-Bioquímica Diagnóstica:**JL85MQ,** **ALKPT3, 2WFKWY, P8AEN8, WNP6JM, GVT6M9, TDZD9Y**
+**Bioquímica Diagnóstica:**JL85MQ, ALKPT3, 2WFKWY, P8AEN8, WNP6JM, GVT6M9, TDZD9Y
 
 Tecnología:
 
-Ingeniería química: **WNYKCD, 8HVPLY, DQ5KTT, J5NJ47,  ME6AAR, D99CEH, XAYS2Y**
+**Ingeniería química:** WNYKCD, 8HVPLY, DQ5KTT, J5NJ47,  ME6AAR, D99CEH, XAYS2Y
 
-Farmacia: **VUGKWY**, **3C99SZ, VBL7L6**
+**Farmacia**: VUGKWY, 3C99SZ, VBL7L6
 
-Química Industrial: **K9W559,, FTJ9YB**
+**Química Industrial:** K9W559,, FTJ9YB
 
-Ingeniería En Alimentos: WNWLP8, **HFAAS9, 985XKC, LGS4DX**
+**Ingeniería En Alimentos:** WNWLP8, HFAAS9, 985XKC, LGS4DX
 
-Ingeniería Agrícola 🌽 : **47JVS9** , **6U3VWW , PYADLG**
+**Ingeniería Agrícola 🌽:** 47JVS9 , 6U3VWW , PYADLG
 
-Contaduría:  **SUAW4X** , **VZDJGS** ,**4U5RXW, TXR9C2**
+**Contaduría**:  SUAW4X , VZDJGS ,4U5RXW, TXR9C2
 
-Informática: **K8KLF2**,  2AAE5B, **E7REA4 , CQ4TYX, VW5TB8, CSYUZN**
+**Informática**: K8KLF2,  2AAE5B, E7REA4 , CQ4TYX, VW5TB8, CSYUZN
 
-Comunicación gráfica: **GKBNW8**
+**Comunicación gráfica**: GKBNW8
 
-MVZ**: 6MURMS**
+**MVZ:** 6MURMS
 
 ###
 
@@ -1545,7 +1549,7 @@ Psicología SUAyED: **HZ6A9Z**, **5WHRX6, BYF2UV,**  **A6KFLN, FKWYFZ**, **MDTK4
 
 ### ***FES Zaragoza*** {#fes-zaragoza}
 
-Biología: KWAFZM, **, NZS26K, ATFDWR, UZK9Z4, X74JDR, XX6TTD, QZEQHG**
+Biología: **KWAFZM**, **, NZS26K, ATFDWR, UZK9Z4, X74JDR, XX6TTD, QZEQHG**
 
 Médico Cirujano: ZWLYNY, K7HSZT, 7WBMZG, Z5B27L, 665H4N, JUPMS4, T8VYDC, BELPYW, Y9DWP5, WHRPQ7, Y9DWP5, 7D3VH8
 
