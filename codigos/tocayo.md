@@ -981,7 +981,6 @@
 | `LGB2ZV` | Stefany | doc |
 | `CF4UBR` | Stefany | doc |
 | `27YHVB` | Sunmy | doc |
-| `X3DZYF` | Suzanne | doc |
 | `JVURUC` | Tadeo | doc |
 | `XR5KLQ` | Tania | doc |
 | `EL5ESZ` | Tania | doc |

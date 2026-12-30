@@ -157,7 +157,6 @@
 | `TVSXD8` | Ingeniería Geológica | doc |
 | `MKKV83` | Ingeniería Geológica | doc |
 | `YG7BHR` | Ingeniería Geológica | doc |
-| `X3DZYF` | Ingeniería Geológica | doc |
 | `ETW2ZZ` | Ingeniería Geomática | doc |
 | `3A7PQZ` | Ingeniería Geomática | doc |
 | `CTPGJB` | Ingeniería Geomática | doc |

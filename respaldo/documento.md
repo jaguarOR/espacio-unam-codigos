@@ -1621,7 +1621,7 @@ Ingeniería en Telecomunicaciones:**QPEKZ5, QNMADL, Q7VTCU, 9RDDKY**
 
 Ingeniería Geofísica: **JBSBZL, S8FQY4 , XH49V6, 5WJBJF, EHKDLJ, 6YPU7Z, EZ55XC**
 
-Ingeniería Geológica:**TVSXD8, MKKV83, YG7BHR, X3DZYF**
+Ingeniería Geológica:**TVSXD8, MKKV83, YG7BHR,**
 
 Ingeniería Geomática **ETW2ZZ, 3A7PQZ, CTPGJB**
 
@@ -1945,7 +1945,7 @@ U9FRDX \- **Nidia** R7ZS2S \- **Noé** MTUVQH \- **Noel** , NVA94H \- **Noemy** 
 4QRXH7 \- **Rosendo** YM9HJ3 \- **Rosaura** BXQMZX \- **Rigoberto**  |
 | **S** |
 | L5GPBK \- **Safir** Q2432U \- **Said** 54HUP2 \- **Salma** PYADLG \- **Salvador** P7PAUD, K7KBUF, AAABHU, BASB5W, 7Y4N48 \- **Samantha**  634MZ6 \- **Samanta** YNPKGP, XSU4PF \- **Sandra**  Z6NQMM, GLWNDS, 6DT6SY, TVGL8J \- **Santiago**  7NSF65 \- **Sara** KNFKMV \- **Sarahi** 2UZB9F \- Sarai PMXRXP, 9RDDKY \- **Saul** 93H9J9 \- **Sayid**
-SKBZDL \- **Sayra** XTEKTV \- **Scarlett** CC2JVA, VMXG5A, FDSTL4 \- **Sebastián** SAKNLC \- **Selene** MAVVEW, Z2PFT2, V2XP99, Q25JJU, XPQ7SN, 9RDDKY \- **Sergio**  8RYZLX \- **Shania**  P8AEN8, F5TN2H, W4MVK9 \- **Sharon**  BYF2UV \- **Sheccid** WGV9N9 **\-** **Sacbe** R6YX47 \- **Sheyla**  WMWPYR **\- Seth** 4HU2PV \- **Silvia** 9ZHNXC, MTXZ58 \- **Sofía** EF38ST \- **Spencer** 9MVBUH \- **Stephanie** LGB2ZV, CF4UBR \- **Stefany** 27YHVB \- **Sunmy** X3DZYF \- **Suzanne** |
+SKBZDL \- **Sayra** XTEKTV \- **Scarlett** CC2JVA, VMXG5A, FDSTL4 \- **Sebastián** SAKNLC \- **Selene** MAVVEW, Z2PFT2, V2XP99, Q25JJU, XPQ7SN, 9RDDKY \- **Sergio**  8RYZLX \- **Shania**  P8AEN8, F5TN2H, W4MVK9 \- **Sharon**  BYF2UV \- **Sheccid** WGV9N9 **\-** **Sacbe** R6YX47 \- **Sheyla**  WMWPYR **\- Seth** 4HU2PV \- **Silvia** 9ZHNXC, MTXZ58 \- **Sofía** EF38ST \- **Spencer** 9MVBUH \- **Stephanie** LGB2ZV, CF4UBR \- **Stefany** 27YHVB \- **Sunmy**  |
 | **T** |
 | JVURUC **\- Tadeo** XR5KLQ, EL5ESZ, DYGJCP \- **Tania** 6Z52ZA **\- Tanya** S7H7BF \- **Tomás**  |
 | **U** |
