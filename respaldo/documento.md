@@ -1139,6 +1139,10 @@ Para esa amistad que reprobó o se quedó un año más: hoy no te tocaba, pero y
 
 «Una de vaca, más vestida de uniforme»: u·dv \+ v·du. Así nadie olvida la derivada de un producto. Idea de José Eduardo. Solo se gana con su código secreto.
 
+**T0D0SUN0**
+
+Por el Taller de Musicoterapia «Todos Somos Uno» de la Facultad de Música, que acompaña a personas con discapacidad y está por cumplir 30 años: la música nos une. Idea de Griselda. Medalla secreta.
+
 ¿Alguien tiene el código de la “startup"?
 
 **No deberías estar estudiando:** Quedarse una hora con la página de Espacio UNAM abierta Pd:si la pestaña se queda quieta más de 15 minutos sin moverte, el tiempo de reinicia.
@@ -1773,7 +1777,7 @@ Ciencias de la Comunicación (SUAyED): **75CQF3, XSLEPM, VFL56D, BHJJJA, DFTXBL 
 
 ### ***Facultad de Contaduría y Administración*** {#facultad-de-contaduría-y-administración}
 
-Administración: 9MEAAP, YPHDQH,  **9ZP2AZ, VBDF4E, , HL67XM U8C9G3, ZX43HM**
+Administración: **9MEAAP, YPHDQH**,  **9ZP2AZ, VBDF4E, , HL67XM U8C9G3, ZX43HM**
 Administración SUAYED a distancia: **FZC5EB, UVJ83P, FFWLPX**
 Contaduría: **DVW383**, **4TB6ZC**, **3C5MX2, N54J7V, ZMY6X9, ZG27YE,  HGGMCD, SUAW4X , BE5FU9 ,5QQJBV, C7NXLY, MU69T3, PZK7RS , 374S23, WNR2GC, ARMS6Z , BXAMZP, M2P8C9, MVNWXC 5WK7AX, NWX4TN, B3FPGG, 6VMRJF, EVKRFU, MDW9W3, LH9W8W, ZTAQVJ, 2M5L75, GULDV4**
 
@@ -1815,7 +1819,7 @@ Psicología SUA: **EMR2XF, U37TKR UMZHHH, , 82H488, SUHQ7N, 2G5REG, LVD3EW, J3HE
 
 ### ***Facultad de Odontología*** {#facultad-de-odontología}
 
-Cirujano Dentista: 2F4XDA, **KJ6ZGE, QQN4JV,YSS7JK, 9ZHNXC, TZ3CU6, 74JVX7, H36HPZ, MQGWQZ, GL8ETS,7VPCWT, QV68T9, 5AGTU8, W6X339, 8GVP6J**
+Cirujano Dentista: **2F4XDA**, **KJ6ZGE, QQN4JV,YSS7JK, 9ZHNXC, TZ3CU6, 74JVX7, H36HPZ, MQGWQZ, GL8ETS,7VPCWT, QV68T9, 5AGTU8, W6X339, 8GVP6J**
 
 Odontologia: **C73DE3, 9R45UR**
 
@@ -1845,7 +1849,7 @@ Matemáticas Aplicadas: **9K99R3**
 
 ***ENAC (Escuela Nacional de Artes Cinematográficas)***
 
-Cinematografía: **JFFLLG**, **XCWUT3**
+Cinematografía: **JFFLLG** , **XCWUT3**
 
 ### ***ENALLT (Escuela Nacional de Lenguass, Lingüística y Traducción)*** {#enallt-(escuela-nacional-de-lenguass,-lingüística-y-traducción)}
 
@@ -1859,13 +1863,13 @@ Teatro y actuación: **DNX7NY**
 
 *CNYN(Centro de Nanociencias y Nanotecnología) (Ensenada):*
 
-Nanotecnología: BXCKLK
+Nanotecnología: **BXCKLK**
 
 ###
 
 ### ***Centro de Física Aplicada y Avanzada (Juriquilla)***  {#centro-de-física-aplicada-y-avanzada-(juriquilla)}
 
-Tecnología: CH2DGW
+Tecnología: **CH2DGW**
 
 # Instituto de Investigaciones en Ecosistemas y Sustentabilidad (Morelia)  {#instituto-de-investigaciones-en-ecosistemas-y-sustentabilidad-(morelia)}
 
@@ -2859,7 +2863,7 @@ SSD55C \- Zunun
 ***23***  **EMXTCA**, **UYSLT3**
 ***24***    **HE4X2K, GTTYS2, 8R5W24**
 ***25*****.    3YCYBM, WUJNCD**
-***26***    **KLVKPA, VLM6JA**
+***26***    **KLVKPA, VLM6JAHE4X2K**
 ***27***
 ***28    QPMGLA***
 ***29***    **F3WH5B**
@@ -3191,7 +3195,7 @@ SSD55C \- Zunun
 
 **Misma carrera, mismo plantel, misma generación: han sufrido los mismos exámenes.**
 
-**Ciencias de la Tierra ENCiT / gen 2025: 7GW9UE**
+**Ciencias de la Tierra ENCiT / gen 2025:** 7GW9UE
 
 **Geografía aplicada ENCIT:**
 
@@ -3219,7 +3223,7 @@ Relaciones Internacionales/ GEN 2020 AJ8KGJ
 
 Relaciones Internacionales SUA/ GEN 2021- NKNAFP, BASB5W, RZ3FZJ
 
-DISEÑO Y COMUNICACIÓN VISUAL / FES Cuautitlán 2023 \- VPRKQA
+DISEÑO Y COMUNICACIÓN VISUAL / FES Cuautitlán 2023 \- VPRKQ
 
 DISEÑO Y COMUNICACIÓN VISUAL / FES Cuautitlán 2024 \- 6HAJFC
 
@@ -3245,17 +3249,17 @@ Psicología CU 2017 SKBZDL
 
 Psicología SUA CU 2018 US24C3
 
-PEDAGOGÍA (presencial)/ Facultad de Filosofía y Letras/2021- PVGAYC, JUDSPC/ 2025-D984G3
+PEDAGOGÍA (presencial)/ Facultad de Filosofía y Letras/2021- PVGAYC , JUDSPC/ 2025-D984G3
 
 PEDAGOGIA (FES ARAGON) 2025: FZTJCT / SQMUC6
 
 PEDAGOGÍA (FFyL) Escolarizado \- Generación 2024 \- L576TC
 
-DERECHO  / Facultad de Derecho SUA / 2024 \- 6S9FH3 / QK7GDH derecho CU 2022 / Derecho CU 2022-2026: 6UQTGW /
+DERECHO  / Facultad de Derecho SUA / 2024 \- 6S9FH3 / QK7GDH derecho CU 2022 / Derecho CU 2022-2026: 6UQTGW  /
 
 Derecho CU 2025: CF4UBR
 
-DERECHO/FES ARAGON: 7Z9MNW /8GHZQ5 \- 2024
+DERECHO/FES ARAGON: 7Z9MNW /8GHZQ \- 2024
 
 Generación 2027 (nuevo ingreso): 27YHVB, PQX8FT
 
@@ -3265,9 +3269,9 @@ Generación 2026-1 7NSF65
 
 ECONOMÍA/Facultad de Economía/ SUAyED/2023/ S5VEZU
 
-ECONOMÍA/Facultad de Economia/ SUAyED/2022/BHXKZL
+ECONOMÍA/Facultad de Economía/ SUAyED/2022/BHXKZL
 
-ECONOMÍA/Facultad de Economía/Escolarizado/2021 8ERZAR, loENFERMERÍA/ Facultad de enfermería y obstetricia/ 2023, KBH4QN
+ECONOMÍA/Facultad de Economía/Escolarizado/2021 8ERZAR , loENFERMERÍA/ Facultad de enfermería y obstetricia/ 2023, KBH4QN
 
 ENFERMERÍA/ Facultad de Estudios Superiores Zaragoza/ Escolarizado/ 2026 \- 3RX6LZ DERECHO  / Facultad de Derecho / 2025 \- LTU3JQ. / DED 2027 \- 3BP4QB / (GFE3DQ/ 2018-2023) / DED-XF9CKK-2023, K6APFR (2025)
 
@@ -3275,9 +3279,9 @@ ENSEÑANZA DE ESPAÑOL SUAYED 2022 \- 4QQA2Z
 
 LENGUA Y LITERATURAS HISPÁNICAS / Facultad de Filosofía y Letras/ 2020 \- LHVZE2 , FYTJY2
 
-MÉDICO CIRUJANO/  Facultad de Medicina/ 2021- DH3XJL, 8VA22G, U44QDA, 6NFGQN, BTJWYA, ***YFJFHK***
+MÉDICO CIRUJANO/  Facultad de Medicina/ 2021- DH3XJL, 8VA22G, U44QDA, 6NFGQN, BTJWYA, YFJFHK
 
-MÉDICO CIRUJANO/  Facultad de Medicina/ 2022 \- KVJNQD,
+MÉDICO CIRUJANO/  Facultad de Medicina/ 2022 \- KVJNQD
 
 MÉDICO CIRUJANO/  Facultad de Medicina/ 2023 \- NU9ED2, HXNPTW
 
@@ -3291,9 +3295,7 @@ MÉDICO CIRUJANO / FES Zaragoza 2023 : QP8C79
 
 MÉDICO CIRUJANO / FES IZTACALA 2025: F5Z27H, 92B2W3
 
-MÉDICO CIRUJANO / FES IZTACALA 2020:
-
-2K9FK5
+MÉDICO CIRUJANO / FES IZTACALA 2020: 2K9FK5
 
 MÉDICO CIRUJANO / FES IZTACALA 2021: P7PAUD
 
@@ -3315,7 +3317,7 @@ ARQUITECTURA CU 2020-2021  5SYS4J
 
 ARQUITECTURA CU 2021  X4BZBK
 
-ARQUITECTURA CU 2018-2023 GHSX27, Z2PFT2
+ARQUITECTURA CU 2018-2023 GHSX27 , Z2PFT2
 
 INGENIERÍA QUÍMICA / FES Zaragoza /2024 \- ZUAMAT yo soy d tu generación S5G28G
 
@@ -3333,15 +3335,12 @@ QFB / FES Zaragoza / 2020 \- DMZQWU
 Quimica Farmaceutica Biologica / Facultad de Química / 2023 \- YURFCE, 2024 \- V45DG9, 2022 \- VV4X6H, 2021-S37KHD
 
 Ingeniería Química Metalurgiaca/ Facultad de Química / 2023 \- 7XMBB9
-TRABAJO SOCIAL FACTS
 
-7UJJVP
+TRABAJO SOCIAL FACTS 7UJJVP
 
  2021 FYZLQT
 
-TRABAJO SOCIAL/FACTS/2024 UJ4PZC
-
-M7B54S
+TRABAJO SOCIAL/FACTS/2024 UJ4PZC, M7B54S
 
 Trabajo Social/SUAyED/2023 5RMV32, 7UJJVP
 
@@ -3525,13 +3524,13 @@ ITSE: W9KP5H (2025)
 
 Ingeniería en Telecomunicaciones, Sistemas y Electrónica \|FESC\|: (2026) GTYWRN
 
-Psicología, FES Zaragoza (2018): **4HU2PV**
+Psicología, FES Zaragoza (2018): 4HU2PV
 
 **FACULTAD DE FILOSOFÍA Y LETRAS**
 
 Filosofía, SUA, CU (2027): LFBBEX
 
-Pedagogía SUAYED (2023) \- **3DDLSL**
+Pedagogía SUAYED (2023) \- 3DDLSL
 
 Literatura dramática y teatro, Facultad de filosofía (2023) QC4WVW
 

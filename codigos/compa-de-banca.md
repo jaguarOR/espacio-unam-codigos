@@ -20,7 +20,6 @@
 | `NKNAFP` | Relaciones Internacionales SUA/ GEN 2021 | doc |
 | `BASB5W` | Relaciones Internacionales SUA/ GEN 2021 | doc |
 | `RZ3FZJ` | Relaciones Internacionales SUA/ GEN 2021 | doc |
-| `VPRKQA` | DISEÑO Y COMUNICACIÓN VISUAL / FES Cuautitlán 2023 | doc |
 | `6HAJFC` | DISEÑO Y COMUNICACIÓN VISUAL / FES Cuautitlán 2024 | doc |
 | `V6ZKQ8` | DISEÑO Y COMUNICACIÓN VISUAL / FES Cuautitlán SUAYED 2025 | doc |
 | `3EADS3` | DISEÑO Y COMUNICACIÓN VISUAL / FAD 2024 | doc |
@@ -46,13 +45,12 @@
 | `6UQTGW` | derecho CU 2022 / Derecho CU 2022-2026 | doc |
 | `CF4UBR` | Derecho CU 2025 | doc |
 | `7Z9MNW` | DERECHO/FES ARAGON | doc |
-| `8GHZQ5` | / | doc |
 | `27YHVB` | Generación 2027 (nuevo ingreso) | doc |
 | `PQX8FT` | Generación 2027 (nuevo ingreso) | doc |
 | `7NSF65` | Generación 2026-1 | doc |
 | `NQK8TW` | (2027) | doc |
 | `S5VEZU` | ECONOMÍA/Facultad de Economía/ SUAyED/2023/ | doc |
-| `BHXKZL` | ECONOMÍA/Facultad de Economia/ SUAyED/2022/ | doc |
+| `BHXKZL` | ECONOMÍA/Facultad de Economía/ SUAyED/2022/ | doc |
 | `8ERZAR` | ECONOMÍA/Facultad de Economía/Escolarizado/2021 | doc |
 | `KBH4QN` | loENFERMERÍA/ Facultad de enfermería y obstetricia/ 2023 | doc |
 | `3RX6LZ` | ENFERMERÍA/ Facultad de Estudios Superiores Zaragoza/ Escolarizado/ 2026 | doc |
@@ -84,7 +82,7 @@
 | `QP8C79` | MÉDICO CIRUJANO / FES Zaragoza 2023 | doc |
 | `F5Z27H` | MÉDICO CIRUJANO / FES IZTACALA 2025 | doc |
 | `92B2W3` | MÉDICO CIRUJANO / FES IZTACALA 2025 | doc |
-| `2K9FK5` | — | doc |
+| `2K9FK5` | MÉDICO CIRUJANO / FES IZTACALA 2020 | doc |
 | `P7PAUD` | MÉDICO CIRUJANO / FES IZTACALA 2021 | doc |
 | `BELPYW` | 2020 | doc |
 | `T8VYDC` | / | doc |
@@ -108,10 +106,10 @@
 | `VV4X6H` | 2022 | doc |
 | `S37KHD` | 2021 | doc |
 | `7XMBB9` | Ingeniería Química Metalurgiaca/ Facultad de Química / 2023 | doc |
-| `7UJJVP` | — | doc |
+| `7UJJVP` | TRABAJO SOCIAL FACTS | doc |
 | `FYZLQT` | 2021 | doc |
 | `UJ4PZC` | TRABAJO SOCIAL/FACTS/2024 | doc |
-| `M7B54S` | — | doc |
+| `M7B54S` | TRABAJO SOCIAL/FACTS/2024 | doc |
 | `5RMV32` | Trabajo Social/SUAyED/2023 | doc |
 | `7UJJVP` | Trabajo Social/SUAyED/2023 | doc |
 | `2AVJJ6` | Trabajo social 2023 | doc |
