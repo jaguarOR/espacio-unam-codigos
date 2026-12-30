@@ -1721,9 +1721,9 @@ Administración de Archivos y Gestión ***Documental***: **M33DPN,**
 
 Filosofía:, **5DV4P9**, **9JURAL, KJFPHV, AFV9RM**
 
-Geografía: **6YLFPN, 6YLFPN, 3W637B, XTEKTV, H6F4BA, G4K6JE,**
+Geografía: **6YLFPN , 6YLFPN , 3W637B, XTEKTV, H6F4BA, G4K6JE,**
 
-Lengua y Literaturas Hispánicas: **VNMPZ9,** **2B9BEB, MD2YTA, CWFTUP, 8N24Z3, LHVZE2, 4ZBCV9, LMHY3H, BR4C76, VMF7FH, BR4C76**
+Lengua y Literaturas Hispánicas: **VNMPZ9,** **2B9BEB, MD2YTA, CWFTUP, 8N24Z3, LHVZE2, 4ZBCV9, LMHY3H, VMF7FH, BR4C76**
 
 Lengua y Literaturas Modernas Francesas: **TVPG8X, AB3MHG, 865U4C, 3GEXKK, XEMANH, H47GVV**
 
@@ -1747,7 +1747,7 @@ Historia: **42GEXU**, **RAUU69**, **Z729FV, FELBKL**
 
 Desarrollo y Gestión Intercultural: **F38M8G**, **Z7BAJP**
 
-Estudios Latinoamericanos: 6DXUFC
+Estudios Latinoamericanos: **6DXUFC**
 
 Letras Clásicas: **EJ7H9W**, **6BX7JC, JMRJPL, MRAV79**
 
@@ -1763,7 +1763,7 @@ Políticas y Administración Pública: **EBAGVV**, **UWTZBJ**, **XH2446, ZTKJWR,
 
 Relaciones Internacionales **6DULNS**,  **NK254K, S7HWRK, E8S6NE, ADBZNZ, DSWH9X, 2FB5UB, JYEF89, QAN9U2, VD522A(sua), V68MGH, RZ3FZJ**
 
-S**o**ciología: **BJ4SN6, S5Y4U2,** SPN24H**, UH9C9E, UJZHQQ, 2Q2JR9, 78WFBX, BFVYYA**
+Sociología: **BJ4SN6, S5Y4U2, SPN24H, UH9C9E, UJZHQQ, 2Q2JR9, 78WFBX, BFVYYA**
 
 Ciencias Políticas y AP A DISTANCIA NUEVO INGRESO: **V7QEMW**
 

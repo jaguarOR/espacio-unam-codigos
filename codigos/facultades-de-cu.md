@@ -447,8 +447,8 @@
 | `LHVZE2` | Lengua y Literaturas Hispánicas | doc |
 | `4ZBCV9` | Lengua y Literaturas Hispánicas | doc |
 | `LMHY3H` | Lengua y Literaturas Hispánicas | doc |
-| `BR4C76` | Lengua y Literaturas Hispánicas | doc |
 | `VMF7FH` | Lengua y Literaturas Hispánicas | doc |
+| `BR4C76` | Lengua y Literaturas Hispánicas | doc |
 | `TVPG8X` | Lengua y Literaturas Modernas Francesas | doc |
 | `AB3MHG` | Lengua y Literaturas Modernas Francesas | doc |
 | `865U4C` | Lengua y Literaturas Modernas Francesas | doc |
@@ -561,14 +561,14 @@
 | `VD522A` | Relaciones Internacionales | doc |
 | `V68MGH` | (sua) | doc |
 | `RZ3FZJ` | (sua) | doc |
-| `BJ4SN6` | S o ciología | doc |
-| `S5Y4U2` | S o ciología | doc |
-| `SPN24H` | S o ciología | doc |
-| `UH9C9E` | S o ciología | doc |
-| `UJZHQQ` | S o ciología | doc |
-| `2Q2JR9` | S o ciología | doc |
-| `78WFBX` | S o ciología | doc |
-| `BFVYYA` | S o ciología | doc |
+| `BJ4SN6` | Sociología | doc |
+| `S5Y4U2` | Sociología | doc |
+| `SPN24H` | Sociología | doc |
+| `UH9C9E` | Sociología | doc |
+| `UJZHQQ` | Sociología | doc |
+| `2Q2JR9` | Sociología | doc |
+| `78WFBX` | Sociología | doc |
+| `BFVYYA` | Sociología | doc |
 | `V7QEMW` | Ciencias Políticas y AP A DISTANCIA NUEVO INGRESO | doc |
 | `75CQF3` | Ciencias de la Comunicación (SUAyED) | doc |
 | `XSLEPM` | Ciencias de la Comunicación (SUAyED) | doc |
