@@ -95,7 +95,7 @@
 | `Z2PFT2` | ARQUITECTURA CU 2018-2023 | doc |
 | `ZUAMAT` | INGENIERÍA QUÍMICA / FES Zaragoza /2024 | doc |
 | `S5G28G` | yo soy d tu generación | doc |
-| `AC6R6Z` | INGENIERÍA QUÍMICA / FES Zaragoza/ 2025 | doc |
+| `AC6R6Z` | ES Zaragoza/ 2025 | doc |
 | `28TBBT` | Ingeniería Química/FQ/2024 | doc |
 | `43MNSA` | INFORMATICA / 2021 | doc |
 | `BXAMZP` | CONTADURÍA / FCA / 2021 | doc |
