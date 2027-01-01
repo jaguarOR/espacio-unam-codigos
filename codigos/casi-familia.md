@@ -474,8 +474,8 @@
 | `KME6SV` | José | doc |
 | `AQRPXV` | Jurado | doc |
 | `U4SC6Q` | Karyme | doc |
-| `CF4UBR` | Kendra | doc |
-| `AUB6XJ` | Kendra | doc |
+| `CF4UBR` | Kendra (no son apellidos 🙃 ) | doc |
+| `AUB6XJ` | Kendra (no son apellidos 🙃 ) | doc |
 | `PYADLG` | Laguna | doc |
 | `Z6NQMM` | Lagunas | doc |
 | `XLB7Z2` | Landa | doc |

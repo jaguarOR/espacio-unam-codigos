@@ -2338,7 +2338,7 @@ AQRPXV- Jurado
 
 U4SC6Q  \-  Karyme
 
-CF4UBR, AUB6XJ \- Kendra
+CF4UBR, AUB6XJ \- Kendra  (no son apellidos 🙃*)*
 **L**
 PYADLG \- Laguna
 Z6NQMM \- Lagunas
@@ -3196,6 +3196,8 @@ SSD55C \- Zunun
 **Misma carrera, mismo plantel, misma generación: han sufrido los mismos exámenes.**
 
 **Ciencias de la Tierra ENCiT / gen 2025:** 7GW9UE
+
+Facultad de ciancias CU Fisica  gen 2022: YMLC35
 
 **Geografía aplicada ENCIT:**
 

@@ -5,6 +5,7 @@
 | Código | Etiqueta | Origen |
 |---|---|---|
 | `7GW9UE` | Ciencias de la Tierra ENCiT / gen 2025 | doc |
+| `YMLC35` | Facultad de ciancias CU Fisica gen 2022 | doc |
 | `8R5W24` | Gen 2026 | doc |
 | `8FWQFZ` | ACTUARIA / FES ACATLAN / GEN 2023 | doc |
 | `ZNFGAC` | ACTUARIA / FES ACATLAN / GEN 2023 | doc |
